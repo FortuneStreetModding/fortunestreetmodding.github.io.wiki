@@ -95,7 +95,7 @@ After that is a table with a large number of entries. Most of them just display 
 
 **Is Practice Board:** Whether or not the board can be played during the Tutorial, editable by clicking the checkbox in its entry on CSMM. There must be one Practice Board per MapSet. It is recommended that the practice board be in the -1 Zone and Order so it is not accessible through Tour Mode or Free Play, but this is not a requirement.
 
-**Unlock ID:** The slot used to determine if the map has been beaten in Tour mode or not, editable by double clicking on the entry in CSMM. Currently, this is somewhat buggy. It is recommended to either set this to 0 if you are adding additional boards, or keep it at the default value if you are only replacing the 36 existing boards.
+**Unlock ID:** The slot used to determine if the map has been beaten in Tour mode or not, editable by double clicking on the entry in CSMM. Currently, this is somewhat buggy. It is recommended to either set this to 0 if you are adding additional boards, or keep it at the default value if you are only replacing the 38 existing boards.
 
 **Venture Cards:** This entry contains a button that shows the user what Venture cards are available on this board’s deck. If you want to change the Venture card deck for a board, you’ll need to edit the .yaml file.
 
@@ -122,7 +122,7 @@ If you load a ROM and then immediately click `File` → `Export to Folder` witho
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/905179192797298730/Screen_Shot_2021-11-02_at_3.34.42_PM.png"width="500">
 
-Clicking `Yes` will cause CSMM to extract your ROM as-is into a folder, with no CSMM changes. You can then replace files in this folder, and use it as a base ROM for CSMM without causing double-dipping glitches. This is most useful if you want to use a base folder but don't know how to extract your ISO with command line tools; or if you want to add custom sound effects to your mod (which requires extra steps that require turning your base ROM into a folder first).
+Clicking `Yes` will cause CSMM to extract your ROM as-is into a folder, with no CSMM changes. You can then replace files in this folder, and use it as a base ROM for CSMM without causing double-dipping glitches. This is most useful if you want to use a base folder but don't know how to extract your ISO with command line tools; or if you want to add custom sound effects to your mod (which requires extra steps that include turning your base ROM into a folder first).
 
 **Tools:** This section contains a few useful tools.
 
@@ -139,7 +139,7 @@ Clicking `Yes` will cause CSMM to extract your ROM as-is into a folder, with no 
 
 If any of these checks fail, pressing the Validate button will inform you of where the error has occurred and where the error is located.
 
-**Optional Patches:** CSMM allows the user to add some extra features to your ROM, and this is where those features are located. As of Version 1.3.3, there are two optional patches available.
+**Optional Patches:** CSMM allows you to add some extra features to your ROM, and this is where those features are located. As of Version 1.3.3, there are two optional patches available.
 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/900094574125535262/VM2.png"width="675">
@@ -288,7 +288,7 @@ If you don’t need a custom track of a certain category, just don’t include t
 
 This portion determines which of the 128 venture cards are available for this board. The text on the bottom is irrelevant for CSMM’s purpose, it is only there for the user to know which number corresponds to which card. The part that matters for CSMM is the “1” or “0” on the left side. This determines whether a card is activated (1) or deactivated (0). Exactly 64 cards must be activated, and 64 must be deactivated. If there are less than 64 cards in a board’s deck, the game will pull the remaining cards from the last stage selected. This is quite glitchy. If there are more than 64 cards activated, the deck will only use the lowest 64 activated cards.
 
-While the vanilla .yaml files come with a venture card section, it is optional. If you delete the section, CSMM will use a [vanilla venture card table which can be found here.](https://github.com/FortuneStreetModding/csmm-qt/blob/96c6c1f12f2d081c6da8a2819b514220422ef4b2/lib/vanilladatabase.cpp#L81-L210) The left column of true/false statements is the default venture card table for Easy mode boards, while the right column is the default table for Standard mode.
+While the vanilla .yaml files come with a venture card section, it is optional. If you delete the section, CSMM will use a [default venture card table which can be found here.](https://github.com/FortuneStreetModding/csmm-qt/blob/96c6c1f12f2d081c6da8a2819b514220422ef4b2/lib/vanilladatabase.cpp#L81-L210) The left column of true/false statements is the default venture card table for Easy mode boards, while the right column is the default table for Standard mode.
 
 ## How to Make a New ROM with CSMM
 
@@ -300,7 +300,7 @@ Before you even open CSMM, you’ll need to prepare all your other files first. 
 
 The first time you use CSMM and every time you move the location of your board assets, you will have to inject every board manually. The method for doing so is as follows:
 
-Start by opening CSMM, then click  Import WBFS/ISO` or press `Control/Command` + `I`. Locate your Base ROM and click `Open`.
+Start by opening CSMM, then click  `Import WBFS/ISO` or press `Control/Command` + `I`. Locate your Base ROM and click `Open`.
 
 Once your ROM loads, choose a board and click `Import .yaml or .zip`. A load prompt will open. Locate the .yaml file in your board’s folder, then click `Open`. Due to the glitches associated with double-dipping, you must do this with every board in your mod pack, from a fresh base ROM.
 
@@ -322,4 +322,4 @@ Click `OK` to confirm your choice.
 
 ### Putting it all Together
 
-Once all your boards have been injected, and you’ve made every optional patch you desire, click `File` → `Export to WBFS/ISO`. Choose a location to save your new ROM to, then choose a file name. The file format your ROM will be exported in depends on the filename you choose: if it ends in “.iso”, CSMM will export an .iso. If the filename ends in anything else, a .wbfs will be exported instead. .iso files are easier to edit in post-production, but .wbfs files have a smaller file size and are faster to create. 
+Once all your boards have been injected, and you’ve made every optional patch you desire, click `File` → `Export to WBFS/ISO`. Choose a location to save your new ROM to, then choose a file name. The file format your ROM will be exported in depends on the filename you choose: if it ends in “.iso”, CSMM will export an .iso. If the filename ends in anything else, a .wbfs will be exported instead. .iso files are easier to edit in post-production, but .wbfs files have a smaller file size and are faster to create. Once you have selected a location and filename, a progress bar will appear. Wait for it to fill up, and you should have a newly modded Custom Street ROM. 
