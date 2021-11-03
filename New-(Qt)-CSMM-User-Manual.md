@@ -195,7 +195,8 @@ The lines within these sections determine the game-language that the titles are 
 
 **clearRank:** Determines the placement that players have to tie or beat to complete Tour Mode for this board, between 1 and 4. 
 
-<img src="https://cdn.discordapp.com/attachments/830680358391250985/899872384721506304/YAML7.png"width="675">
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/899872384721506304/YAML7.png"width="675"></p>
 
 **looping:** If the board is a looping board, this is where the settings for the loop are located.
 
@@ -209,7 +210,8 @@ The lines within these sections determine the game-language that the titles are 
 
 ### Custom Assets
 
-<img src="https://cdn.discordapp.com/attachments/830680358391250985/899143315658792990/YAML_4.png"width="675">
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/899143315658792990/YAML_4.png"width="675"></p>
 
 **background:** determines the background that will be used for this board. If the argument you enter is a background that already exists in the vanilla game, CSMM will simply use that background, without you having to supply the files for it. Valid vanilla background arguments include:
 
