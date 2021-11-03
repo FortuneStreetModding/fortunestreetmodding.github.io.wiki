@@ -102,7 +102,7 @@ After that is a table with a large number of entries. Most of them just display 
 At the bottom left corner of the CSMM window, two buttons can be found: `Add Map` and `Remove Map`. Clicking `Add Map` will add a new row to the CSMM table, with blanked out data. You will need to change the MapSet, Zone, and Order of this row to make the new map playable when your ROM is created. 
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/830680358391250985/900102636362149888/CSMM4.png"width="675">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/900102636362149888/CSMM4.png"width="800">
 
 Clicking `Remove Map` will summon a prompt asking if you are sure you want to remove the selected map or maps. If you click `Yes` on this prompt, any map you have selected will be permanently removed from the table, and when you make your new ROM, the map(s) will be absent from its files. 
 
