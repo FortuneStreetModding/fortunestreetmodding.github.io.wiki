@@ -316,7 +316,7 @@ To change the ID of your ROM, click `Optional Patches` → `PatchSaveID`. A prom
 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/900094600717406258/VM3.png"width="675">
-<p align="center"><sub><i>(I want my mod to have a suffix of BB, so it would be nice if people didn’t use that one)..</i></sub></p>
+<p align="center"><sub><i>I want my mod to have a suffix of BB, so it would be nice if people didn’t use that one.</i></sub></p>
 
 Click `OK` to confirm your choice.
 
