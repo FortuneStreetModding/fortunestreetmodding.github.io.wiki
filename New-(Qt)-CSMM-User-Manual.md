@@ -122,7 +122,7 @@ If you load a ROM and then immediately click `File` → `Export to Folder` witho
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/905179192797298730/Screen_Shot_2021-11-02_at_3.34.42_PM.png"width="500">
 
-Clicking `Yes` will cause CSMM to extract your ROM as-is into a folder, with no CSMM changes. You can then replace files in this folder, and use it as a base ROM for CSMM without causing double-dipping glitches. This is only really useful If you just desperately want to avoid using Wiiscrubber; or if you want to add custom sound effects to your mod (which requires extra steps that require turning your base ROM into a folder first).
+Clicking `Yes` will cause CSMM to extract your ROM as-is into a folder, with no CSMM changes. You can then replace files in this folder, and use it as a base ROM for CSMM without causing double-dipping glitches. This is most useful if you want to use a base folder but don't know how to extract your ISO with command line tools; or if you want to add custom sound effects to your mod (which requires extra steps that require turning your base ROM into a folder first).
 
 **Tools:** This section contains a few useful tools.
 
