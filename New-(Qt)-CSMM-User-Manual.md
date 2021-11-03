@@ -283,7 +283,8 @@ If you don’t need a custom track of a certain category, just don’t include t
 
 ### Venture Cards
 
-<img src="https://cdn.discordapp.com/attachments/830680358391250985/899143337955708988/YAML5.png"width="800">
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/899143337955708988/YAML5.png"width="800"></p>
 
 This portion determines which of the 128 venture cards are available for this board. The text on the bottom is irrelevant for CSMM’s purpose, it is only there for the user to know which number corresponds to which card. The part that matters for CSMM is the “1” or “0” on the left side. This determines whether a card is activated (1) or deactivated (0). Exactly 64 cards must be activated, and 64 must be deactivated. If there are less than 64 cards in a board’s deck, the game will pull the remaining cards from the last stage selected. This is quite glitchy. If there are more than 64 cards activated, the deck will only use the lowest 64 activated cards.
 
