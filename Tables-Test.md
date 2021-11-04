@@ -25,4 +25,4 @@
 </tr>
 </table>
 
-<sup>1</sup> This is only required if you are designing your board for Standard mode<br> <sup>2</sup> This is not required in the sense that the game will crash if you don't include it. Promotions, a major part of Fortune Street gameplay, will not function without these tiles, so unless you are planning a promotion-less gimmick board, these should be on every board
+<sup>1</sup> This is only required if you are designing your board for Standard mode<br> <sup>2</sup> This is not required in the sense that the game will crash if you don't include it. Promotions, a major part of Fortune Street gameplay, will not function without these tiles, so unless you are planning a promotion-less gimmick board, these should be on every board you make
