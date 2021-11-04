@@ -25,4 +25,8 @@
 </tr>
 </table>
 
-<sup>1</sup> This is only required if you are designing your board for Standard mode<br> <sup>2</sup> This is not required in the sense that the game will crash if you don't include it. Promotions, a major part of Fortune Street gameplay, will not function without these tiles, so unless you are planning a promotion-less gimmick board, these should be on every board you make
+<sup>1</sup> This requirement only applies if you are designing your board for Standard mode.<br> <sup>2</sup> This is not required in the sense that the game will crash if you don't include it. Promotions, a major part of Fortune Street gameplay, will not function without these tiles, so unless you are planning a promotion-less gimmick board, these should be on every board you make.
+
+In case you are curious, the smallest playable Standard mode board looks like this:
+<p align="center">
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/905705481128001566/Smallest_Playable_Board.png"width="675"><br><p align="center"><sub><i>It doesn't look very fun to play, though...</i></sub></p>
