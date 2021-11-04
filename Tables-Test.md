@@ -25,5 +25,4 @@
 </tr>
 </table>
 
-* This is only required if you are designing your board for Standard mode
-** This is only required if you are designing your board for Easy mode
+* This is only required if you are designing your board for Standard mode<br> ** This is only required if you are designing your board for Easy mode
