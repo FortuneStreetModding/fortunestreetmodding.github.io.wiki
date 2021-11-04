@@ -21,7 +21,7 @@
 </tr>
 <tr>
    <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905692703474475038/2.GuideShopMinimumTiny.png"></td>
-   <td>A combination of at least 6 Property + Vacant Plot tiles (At least 3 shops per District, and at least 2 Districts)<sup>1</sup></td>
+   <td>A total of at least 6 Property & Vacant Plot tiles (At least 3 shops per District, and at least 2 Districts)<sup>1</sup></td>
 </tr>
 </table>
 
