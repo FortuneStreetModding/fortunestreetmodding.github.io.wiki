@@ -1,28 +1,28 @@
 <table>
 <tr>
-   <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905684308092661800/GuideBankTiny.png"></td>
+   <td><p align="center"><img src="https://cdn.discordapp.com/attachments/830680358391250985/905684308092661800/GuideBankTiny.png"></p></td>
    <td>At least one Bank tile, with one Bank at Tile ID #0</td>
 </tr>
 <tr>
-   <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905684311951437834/GuideCasinoTiny.png"></td>
+   <td><p align="center"><img src="https://cdn.discordapp.com/attachments/830680358391250985/905684311951437834/GuideCasinoTiny.png"></p></td>
    <td>At least one Arcade/Casino tile</td>
 </tr>
 <tr>
-   <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905684320017084446/GuideSleepTiny.png"></td>
+   <td><p align="center"><img src="https://cdn.discordapp.com/attachments/830680358391250985/905684320017084446/GuideSleepTiny.png"></p></td>
    <td>At least one Take a Break tile</td>
 </tr>
 <tr>
-   <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905684316166701066/GuideCommissionTiny.png"></td>
+   <td><p align="center"><img src="https://cdn.discordapp.com/attachments/830680358391250985/905684316166701066/GuideCommissionTiny.png"></p></td>
    <td>At least one Boon/Small Commission tile</td>
 </tr>
 <tr>
-   <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905692700173537320/2.GuideShopMinimum.png"></td>
-   <td>A combination of at least 6 Property + Vacant Plot tiles (At least 3 shops per District, and at least 2 Districts)<sup>1</sup></td>
+   <td><p align="center"><img src="https://cdn.discordapp.com/attachments/830680358391250985/905692700173537320/2.GuideShopMinimum.png"></p></td>
+   <td>A combination of at least 6 Property + Vacant Plot tiles<br> (At least 3 shops per District, and at least 2 Districts)<sup>1</sup></td>
 </tr>
 <tr>
-   <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905692703474475038/2.GuideShopMinimumTiny.png"></td>
-   <td>A total of at least 6 Property & Vacant Plot tiles (At least 3 shops per District, and at least 2 Districts)<sup>1</sup></td>
+   <td><p align="center"><img src="https://cdn.discordapp.com/attachments/830680358391250985/905700386403405844/3.GuideSuits.png"></p></td>
+   <td>At least one of each of the four Suit squares,<br> and/or at least one Rotating Suit square<sup>2</sup></td>
 </tr>
 </table>
 
-<sup>1</sup> This is only required if you are designing your board for Standard mode<br> <sup>2</sup> This is only required if you are designing your board for Easy mode
+<sup>1</sup> This is only required if you are designing your board for Standard mode<br> <sup>2</sup> This is not required in the sense that the game will crash if you don't include it. Promotions, a major part of Fortune Street gameplay, will not function without these tiles, so unless you are planning a promotion-less gimmick board, these should be on every board
