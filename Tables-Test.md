@@ -29,4 +29,4 @@
 
 In case you are curious, the smallest playable Standard mode board looks like this:
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/830680358391250985/905705481128001566/Smallest_Playable_Board.png"width="675"><br><p align="center"><sub><i>It doesn't look very fun to play, though...</i></sub></p>
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/905705481128001566/Smallest_Playable_Board.png"width="675"><p align="center"><sub><i>It doesn't look very fun to play, though...</i></sub></p>
