@@ -15,4 +15,15 @@
    <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905684316166701066/GuideCommissionTiny.png"></td>
    <td>At least one Boon/Small Commission tile</td>
 </tr>
+<tr>
+   <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905692700173537320/2.GuideShopMinimum.png"></td>
+   <td>A combination of at least 6 Property + Vacant Plot tiles (At least 3 shops per District, and at least 2 Districts)*</td>
+</tr>
+<tr>
+   <td><img src="https://cdn.discordapp.com/attachments/830680358391250985/905692703474475038/2.GuideShopMinimumTiny.png"></td>
+   <td>A combination of at least 6 Property + Vacant Plot tiles (At least 3 shops per District, and at least 2 Districts)*</td>
+</tr>
 </table>
+
+* This is only required if you are designing your board for Standard mode
+** This is only required if you are designing your board for Easy mode
