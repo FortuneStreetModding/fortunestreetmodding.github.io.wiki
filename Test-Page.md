@@ -43,3 +43,11 @@ And the smallest playable Easy Mode board looks like this:
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/905936261938831390/Smallest_Playable_Easy_Board.png"width="675">
 <p align="center"><sub><i>Neither of these look very fun to play, though...</i></sub></p>
+
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/78046059/145347205-f152c325-db8b-441f-936a-99d886d9d920.gif"width="675">
+
+
+
+
