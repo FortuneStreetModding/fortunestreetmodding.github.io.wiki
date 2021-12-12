@@ -51,3 +51,6 @@ And the smallest playable Easy Mode board looks like this:
 
 
 
+
+
+
