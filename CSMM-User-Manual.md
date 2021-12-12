@@ -45,7 +45,7 @@ The bare minimum files you will need to get started are:
 
 If you want to include custom assets, you will also need:
 * Image editing software capable of editing and creating .png images, for custom icons. [Firealpaca](https://firealpaca.com/) and [Krita](https://krita.org/en/) are available for free on Windows and Mac if you need to download a program for this purpose.
-* .brstm tracks for custom music. You can download tracks from [smashcustommusic.net,](http://smashcustommusic.net/) or create your own tracks [by following the instructions from the Custom Music guide.](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate). 
+* .brstm tracks for custom music. You can download tracks from [smashcustommusic.net,](http://smashcustommusic.net/) or create your own tracks [by following the instructions from the Custom Music guide.](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate)
   * If you want to create your own .brstm tracks, you will also need a copy of Brawlcrate. [Brawlcrate can be downloaded on its own Github page by clicking here.](https://github.com/soopercool101/BrawlCrate/releases) 
 * .cmpres and .scene files for custom backgrounds. You can create custom backgrounds [by following the instructions from the Custom Environments guide. guide.](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki/Creating-Custom-Environments-with-Blender-and-BrawlCrate) 
 
