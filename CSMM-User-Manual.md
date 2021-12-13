@@ -65,7 +65,7 @@ CSMM requires Wiimms ISO Tools (WIT) and the SZS Toolkit in order to function. Y
 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/899820764457467934/Screen_Shot_2021-10-18_at_2.45.25_PM.png"width="675">
-<p align="center"><sub><i>This prompt will also appear if CSMM has detected that you don’t have WIT or SZS and you try to load a ROM.</i></sub></p>
+<p align="center"><sup><i>This prompt will also appear if CSMM has detected that you don’t have WIT or SZS and you try to load a ROM.</i></sup></p>
 
 As of the time of writing (November 2nd, 2021), the urls that appear by default are up to date, so you shouldn’t have to enter anything in yourself. Just click `OK` and the external tools should download for you. However, if you are reading this guide far in the future, the links may not be up to date anymore, in which case you’ll have to find the current location where WIT and SZS can be downloaded and enter the new urls in this prompt.
 
@@ -77,7 +77,7 @@ Once you’ve downloaded the external tools, it’s time to open your base ROM. 
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/899850969494482955/CSMM1.png">
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/899850976289255474/CSMM2.png">
-<p align="center"><sub><i>I made the window very long and thin to demonstrate a single row, but your window will probably be normally shaped.</i></sub></p>
+<p align="center"><sup><i>I made the window very long and thin to demonstrate a single row, but your window will probably be normally shaped.</i></sup></p>
 
 Each row represents a board in the ROM’s files, and each column represents some aspect of the board’s data that can be edited by CSMM or the .yaml file.
 
@@ -316,7 +316,7 @@ To change the ID of your ROM, click `Optional Patches` → `PatchSaveID`. A prom
 
 <p align="center">
 <img src="https://cdn.discordapp.com/attachments/830680358391250985/900094600717406258/VM3.png"width="675">
-<p align="center"><sub><i>I want my mod to have a suffix of BB, so it would be nice if people didn’t use that one.</i></sub></p>
+<p align="center"><sup><i>I want my mod to have a suffix of BB, so it would be nice if people didn’t use that one.</i></sup></p>
 
 Click `OK` to confirm your choice.
 
