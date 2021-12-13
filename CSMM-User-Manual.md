@@ -52,7 +52,7 @@ If you want to include custom assets, you will also need:
 For every board, **the .frb board file, .yaml map descriptor file, and all custom assets (collectively, the board assets) need to be in the same folder.** This is because CSMM only searches the folder that contains the .yaml file for board assets, not your entire computer. Personally, I like to be neat, so I put each of my boards’ assets into a separate folder, labeled in the internal order of the board slots.
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/830680358391250985/899767875139674152/Organization1.png"width="450"> <img src="https://cdn.discordapp.com/attachments/830680358391250985/899767899353399306/Organization2.png"width="450"></p>
+<img src="https://cdn.discordapp.com/attachments/830680358391250985/899767875139674152/Organization1.png"width="450"><img src="https://cdn.discordapp.com/attachments/830680358391250985/899767899353399306/Organization2.png"width="450"></p>
 
 This level of organization isn’t strictly necessary. You could put all of the board assets for your entire mod pack into one folder and it would still work, although you may have a harder time finding the files you need that way.
 
