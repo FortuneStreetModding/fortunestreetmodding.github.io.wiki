@@ -33,6 +33,16 @@ I'm not experienced with Linux. If you know of a good free virtual machine that 
 
 [Ghidra Gamecube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader) and [Ghidra Gekko/Broadway Language Definition:](https://github.com/aldelaro5/ghidra-gekko-broadway-lang) Tools for Ghidra that improve its function with Gamecube and Wii files.
 
+[PowerPC Assembly Tools:](https://github.com/BullyWiiPlaza/power-pc-eabi-assembling) Tools for compiling ASM code into binaries.
+
+[HxD Hex Editor](https://mh-nexus.de/en/downloads.php?product=HxD20) and [HexFiend:](https://github.com/HexFiend/HexFiend/releases/tag/v2.14.1) Hex Editors that allow you to directly edit the bytes of any file, no matter its format. HxD runs on Windows while HexFiend runs on MacOS.
+
+[Hackers' Delight Magic Numbers:](https://web.archive.org/web/20170414211927/http://www.hackersdelight.org/magic.htm) Generates magic numbers and shifts for hexadecimal-based division operations. This is an old website preserved through the Wayback Machine, so it's slow to load, but it gets the job done.
+
+Gecko Codes: Used to change the function of the game in ways that can't (or shouldn't) be done with a main.dol edit.
+* [Boom Street (PAL):](https://gamehacking.org/game/56556)
+* [Fortune Street (NTSC-U):](https://gamehacking.org/game/134908)
+
 ## Board Design
 
 [Fortune Street Board Porting Spreadsheet:](https://docs.google.com/spreadsheets/d/17dwlam0YZgbq0YVIVwxCXQuPApYiUMVixgD-u3JpB34/edit?usp=sharing) A group of modders is undertaking a collaborative effort to port the boards from other Fortune Street games to Fortune Street Wii. This spreadsheet is used to document their work on the project.
@@ -44,6 +54,7 @@ Fortune Street Board Databases: Several websites store images of the layout of b
 * [Fortune Street Special](http://pia-itast.sakura.ne.jp/ps2/is-sp.html)
 * [Fortune Street Portable](https://pia-itast.sakura.ne.jp/psp/is-portable.html)
 * [Fortune Street DS](https://wikiwiki.jp/itastds/%E3%83%9E%E3%83%83%E3%83%97)
+* [Fortune Street 30th Anniversary](http://itaster-o.com/i30/i30_top.html)
 
 ## Music And Sound
 
@@ -67,10 +78,21 @@ TheChibChibi has made two video tutorials for FireAlpaca that you may want to wa
 And Jenna Drawing has made a tutorial for Krita:
 * <i>[HOW TO PAINT IN KRITA 🎨✨ (Digital Art Tutorial 2020)](https://www.youtube.com/watch?v=Z06RRp81iDM)</i>
 
+[Custom Street Mega.nz Character Color Textures Folder:](https://mega.nz/folder/zwtxFKbB#T6O_yc4TypqtLqbarM6dvw)<sup>[2](#footnotes)</sup> Downloadable versions of the various textures for the playable character colors, with proper filenames for Dolphin texture packs. This also includes a few custom textures.
+
 ## Models and 3D Art
 
-## Discord
+[Blender:](https://www.blender.org/) A free and open source 3D modelling program. Useful for creating custom backgrounds and characters.
+
+[Better Fbx Importer & Exporter:](https://blendermarket.com/products/better-fbx-importer--exporter): A tool for importing and converting models in .fbx format with Blender, which doesn't have good support for the format natively. This is paid software, it costs $28 for an individual purchase. Unfortunately I couldn't find a similar free software for this purpose.
+
+## Social Media
+
+* [Discord](https://discord.gg/zdB65enGkm)
+* [YouTube](https://www.youtube.com/channel/UCYe4nHqb0HcWZ0pnoDP0Ijw)
+* [Twitch](https://www.twitch.tv/customstreet)
 
 ## Footnotes
 
 <sup>1. Custom Street Music Folder Key: `I6-xT9eUL_JhGwuXw84MFw`</sup>
+<sup>2. Custom Street Mega.nz Character Color Textures Folder Key: `T6O_yc4TypqtLqbarM6dvw`</sup>
