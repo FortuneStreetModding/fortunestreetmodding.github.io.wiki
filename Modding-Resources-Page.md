@@ -94,5 +94,5 @@ And Jenna Drawing has made a tutorial for Krita:
 
 ## Footnotes
 
-<sup>1. Custom Street Music Folder Key: `I6-xT9eUL_JhGwuXw84MFw`</sup>
+<sup>1. Custom Street Music Folder Key: `I6-xT9eUL_JhGwuXw84MFw`</sup><br>
 <sup>2. Custom Street Mega.nz Character Color Textures Folder Key: `T6O_yc4TypqtLqbarM6dvw`</sup>
