@@ -84,7 +84,7 @@ And Jenna Drawing has made a tutorial for Krita:
 
 [Blender:](https://www.blender.org/) A free and open source 3D modelling program. Useful for creating custom backgrounds and characters.
 
-[Better Fbx Importer & Exporter:](https://blendermarket.com/products/better-fbx-importer--exporter): A tool for importing and converting models in .fbx format with Blender, which doesn't have good support for the format natively. This is paid software, it costs $28 for an individual purchase. Unfortunately I couldn't find a similar free software for this purpose.
+[Better Fbx Importer & Exporter:](https://blendermarket.com/products/better-fbx-importer--exporter) A tool for importing and converting models in .fbx format with Blender, which doesn't have good support for the format natively. This is paid software, it costs $28 for an individual purchase. Unfortunately I couldn't find a similar free software for this purpose.
 
 ## Social Media
 
