@@ -76,7 +76,7 @@ TheChibChibi has made two video tutorials for FireAlpaca that you may want to wa
 * <i>[FireAlpaca Tutorial: FAQs](https://www.youtube.com/watch?v=RbWxBFN8E8U)</i>
 
 And Jenna Drawing has made a tutorial for Krita:
-* <i>[HOW TO PAINT IN KRITA 🎨✨ (Digital Art Tutorial 2020)](https://www.youtube.com/watch?v=Z06RRp81iDM)</i>
+* <i>[How to Paint in Krita 🎨✨ (Digital Art Tutorial 2020)](https://www.youtube.com/watch?v=Z06RRp81iDM)</i>
 
 [Custom Street Mega.nz Character Color Textures Folder:](https://mega.nz/folder/zwtxFKbB#T6O_yc4TypqtLqbarM6dvw)<sup>[2](#footnotes)</sup> Downloadable versions of the various textures for the playable character colors, with proper filenames for Dolphin texture packs. This also includes a few custom textures.
 
