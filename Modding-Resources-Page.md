@@ -25,7 +25,7 @@ Some of these links are to Mega.nz drives. Mega.nz can be annoying and ask for a
 
 I'm not experienced with Linux. If you know of a good free virtual machine that works on Linux, let me know and I'll add it here.
 
-[Microsoft Windows 10 ISO download:](https://www.microsoft.com/en-us/software-download/windows10ISO) In order to use a virtual machine, you'll need to install a copy of your chosen operating system. Microsoft's official website conveniently offers free downloads of Windows 10 in the form of .iso files, so. You'll still need your own license to activate Windows after installing it on your virtual machine.
+[Microsoft Windows 10 ISO download:](https://www.microsoft.com/en-us/software-download/windows10ISO) In order to use a virtual machine, you'll need to install a copy of your chosen operating system. Microsoft's official website conveniently offers free downloads of Windows 10 in the form of .iso files. You'll still need your own license to activate Windows after installing it on your virtual machine.
 
 ## Coding
 
