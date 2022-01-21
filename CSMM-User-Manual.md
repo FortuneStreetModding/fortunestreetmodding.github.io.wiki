@@ -151,7 +151,7 @@ If any of these checks fail, pressing the Validate button will inform you of whe
 
 The .yaml file is what CSMM uses to determine what changes to make to the Fortune Street ROM and where to make them. In other words, it’s an instruction sheet for the program to use. These instructions are written in plaintext, so you can edit the .yaml file with a standard text editor (Notepad for Windows, TextEdit for Mac). You could also make a working .yaml file completely from scratch since they are just text files, although it is much easier and faster to export a .yaml file from CSMM and edit that instead. 
 
-To export a .yaml file, Open CSSM and click `File` → `Import` WBFS/ISO or press `Control/Command` + `I` to load a ROM. Locate your ROM of choice, wait for CSMM to load, choose a board, then click `Export .yaml`. When the save prompt opens, choose a location to export the .yaml file to, then click `Save`.
+To export a .yaml file, Open CSSM and click `File` → `Import WBFS/ISO` or press `Control/Command` + `I` to load a ROM. Locate your ROM of choice, wait for CSMM to load, choose a board, then click `Export .yaml`. When the save prompt opens, choose a location to export the .yaml file to, then click `Save`.
 
 ### Text 
 
