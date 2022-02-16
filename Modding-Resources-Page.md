@@ -60,7 +60,7 @@ Fortune Street Board Databases: Several websites store images of the layout of b
 
 [Looping Audio Converter:](https://github.com/libertyernie/LoopingAudioConverter/releases) A specialized program for conversion between the Wii .brstm format and a variety of other formats. If you need to create a custom .brstm track and Brawlcrate isn't working for you, this is a great alternative.
 
-[Brawl Utils: BRSTM Converter](https://www.lakora.us/brawl/brstm/old.html) An alternative program for converting .brtsm tracks. Looping Audio Converter gave me trouble with converting long audio files, but this program converted them without trouble.
+[Brawl Utils: BRSTM Converter](https://www.lakora.us/brawl/brstm/old.html) An alternative program for converting .brtsm tracks. Looping Audio Converter gave me trouble with converting longer (> 50 minutes) audio files, but this program converted them without issue.
 
 [Smash Custom Music:](https://smashcustommusic.net) The largest database of .brstm music, with soundtracks from over 5,000 games. Most of your custom music needs will be satisfied with this site alone.
 
