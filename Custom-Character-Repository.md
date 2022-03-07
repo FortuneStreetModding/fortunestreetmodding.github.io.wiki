@@ -9,3 +9,5 @@ Character modding has been pioneered by Princess Peachy ❤️, so most of the c
 [White Mage over Dragonlord by Princess Peachy ❤️:](Link not available) Fortune Street Wii wasn't the first game in which Nintendo and Square Enix collaborated, and it wouldn't be the last. The White Mage model and animations in this mod comes from another collaboration between the two companies: Mario Sports Mix.
 
 [Pauline over Platypunk by Princess Peachy ❤️:](Link not available) Let's do the Odyssey! Since the Switch's flagship game put Pauline back in the spotlight, she's been featured in many Mario spinoff games. This mod fits her into Fortune Street, using the model from Mario Kart Tour and animations from various Dragon Quest characters in Fortune Street Wii.
+
+[Black Mage by RobinFTW#4936:](https://drive.google.com/drive/folders/19KXGHo4bP9sz9LiqI98MucV5sjYrhqtg?usp=sharing) A Black Mage from Mario Sports Mix, to go with the white one. Comes with two palettes: a regular palette which goes over Yangus and a red palette which goes over Stella.
