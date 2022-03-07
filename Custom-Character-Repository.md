@@ -2,9 +2,9 @@
 
 Character modding has been pioneered by Princess Peachy ❤️, so most of the character mods are made by them. In time, character mods made by more people will be released.
 
-[Peach Animation Upgrade by Princess Peachy ❤️:](https://drive.google.com/file/d/1ZrEces1tVdOhblGrCnYmEYMI2j4EKshB/view?usp=sharing) Ever thought that Peach's animations were kind of... lacking? If you have, this is the mod for you. Peach is still Peach, but this version uses the more dynamic animations from Mario Party 9.
+[Peach Animation Upgrade by Princess Peachy ❤️:](Link not available) Ever thought that Peach's animations were kind of... lacking? If you have, this is the mod for you. Peach is still Peach, but this version uses the more dynamic animations from Mario Party 9.
 
-[Rosalina over Carver by Princess Peachy ❤️:](Link not available) An updated version of Peachy's first character mod. Rosalina is a mainstay in most Mario spinoff games since the Wii era, but she's conspicuously missing from Fortune Street Wii. This mod fixes that, replacing Carver with Rosalina using the model and animations from Super Mario Party.
+[Rosalina over Carver by Princess Peachy ❤️:](https://drive.google.com/file/d/1ZrEces1tVdOhblGrCnYmEYMI2j4EKshB/view?usp=sharing) An updated version of Peachy's first character mod. Rosalina is a mainstay in most Mario spinoff games since the Wii era, but she's conspicuously missing from Fortune Street Wii. This mod fixes that, replacing Carver with Rosalina using the model and animations from Super Mario Party.
 
 [White Mage over Dragonlord by Princess Peachy ❤️:](Link not available) Fortune Street Wii wasn't the first game in which Nintendo and Square Enix collaborated, and it wouldn't be the last. The White Mage model and animations in this mod comes from another collaboration between the two companies: Mario Sports Mix.
 
