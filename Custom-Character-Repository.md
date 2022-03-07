@@ -1,4 +1,6 @@
-## _Until the website has a characters section, this is where the custom characters people have created will be stored so that they don't get buried in the Discord channel._
+## Until the website has a characters section, this is where the custom characters people have created will be stored so that they don't get buried in the Discord channel.
+
+### _Note: The modders who have made these custom characters also created the download links that you see here. They are responsible for keeping those links active. If you find a dead link, contact the creator._
 
 Character modding has been pioneered by Princess Peachy ❤️, so most of the character mods are made by them. In time, character mods made by more people will be released.
 
