@@ -4,7 +4,7 @@ This wiki is under construction, as we work to update the old modding tutorials 
 
 There are currently two guides in this wiki:
 * [CSMM User Manual](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/CSMM-User-Manual)
-* [Fortune Avenue User Manual(https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Fortune-Avenue-User-Manual)
+* [Fortune Avenue User Manual](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Fortune-Avenue-User-Manual)
 
 As well as two resource link pages:
 * [Modding Resources Page](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Modding-Resources-Page)
