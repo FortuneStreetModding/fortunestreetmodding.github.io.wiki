@@ -26,6 +26,8 @@ I've scrapped the table on Github. I never updated it after its initial posting,
 
 [The main.dol editing spreadsheet can be found by clicking this link. If you already know what you're doing, there's no need to further waste your time here.](https://docs.google.com/spreadsheets/d/1F8uVgTjJztocHCTGh5NZAYghoriBB6YVTgjD_abM1P8)
 
+If you need an explanation on what the .main.dol is, where to locate it, or how to edit it, continue reading this guide.
+
 ## The Basics
 
 **What is the main.dol? Why might one want to edit it?**
