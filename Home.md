@@ -8,7 +8,7 @@ There are currently nine guides in this wiki:
 * [Getting Started with the Fortune Street Filesystem](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Getting-Started-with-the-Fortune-Street-Filesystem)
 * [Creating Custom Looping Music with Audacity and BrawlCrate](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate)
 * [Creating Custom Environments with Blender and BrawlCrate](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Environments-with-Blender-and-BrawlCrate)
-* [Assembly Hacking Reference](Fhttps://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Assembly-Hacking-Reference)
+* [Assembly Hacking Reference](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Assembly-Hacking-Reference)
 * [Main.dol Editing Guide](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Main.dol-Editing-Guide)
 * [Step by Step guide to playing on Wiimmfi with Dolphin](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Editing-Step-by-Step-guide-to-playing-on-Wiimmfi-with-Dolphin)
 * [Vanilla Venture Card Statistics](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Vanilla-Venture-Card-Statistics)
