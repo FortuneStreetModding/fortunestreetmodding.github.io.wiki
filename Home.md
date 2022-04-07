@@ -8,10 +8,10 @@ There are currently nine guides in this wiki:
 * [Getting Started with the Fortune Street Filesystem](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Getting-Started-with-the-Fortune-Street-Filesystem)
 * [Creating Custom Looping Music with Audacity and BrawlCrate](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate)
 * [Creating Custom Environments with Blender and BrawlCrate](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Environments-with-Blender-and-BrawlCrate)
-* [Assembly Hacking Reference](FAKE LINK)
+* [Assembly Hacking Reference](Fhttps://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Assembly-Hacking-Reference)
 * [Main.dol Editing Guide](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Main.dol-Editing-Guide)
-* [Step by Step guide to playing on Wiimmfi with Dolphin](FAKE LINK)
-* [Vanilla Venture Card Statistics](FAKE LINK)
+* [Step by Step guide to playing on Wiimmfi with Dolphin](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Editing-Step-by-Step-guide-to-playing-on-Wiimmfi-with-Dolphin)
+* [Vanilla Venture Card Statistics](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Vanilla-Venture-Card-Statistics)
 
 As well as two resource link pages:
 * [Modding Resources Page](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Modding-Resources-Page)
