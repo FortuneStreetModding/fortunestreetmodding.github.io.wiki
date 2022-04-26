@@ -32,6 +32,7 @@ I'm not experienced with Linux. If you know of a good free virtual machine that 
 [Ghidra](https://ghidra-sre.org/): A software reverse engineering (SRE) suite of tools developed by NSA's Research Directorate. <sup>I don't really understand Ghidra, so someone who understands it can explain it better. I just stole this description from their website.</sup>
 
 [Ghidra Gamecube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader) is required so that Ghidra understands the Binary Code that the Wii usees (Gekko Broadway: A variant of PowerPC).
+
 **Note:** As of the most recent release Ghidra 10.1.3, there is still no compatible version of the Ghidra GameCube Loader available. As a workaround, it is sufficient to extract this zip file into the root folder of your Ghidra installation: [ghidra-gekko-broadway-lang.zip](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/files/8564501/ghidra-gekko-broadway-lang.zip)
 
 [PowerPC Assembly Tools:](https://github.com/BullyWiiPlaza/power-pc-eabi-assembling) Tools for compiling ASM code into binaries.
