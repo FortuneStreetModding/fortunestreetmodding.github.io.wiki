@@ -1,9 +1,12 @@
 ## Until the website has a characters section, this is where the custom characters people have created will be stored so that they don't get buried in the Discord channel.
 
 ### _Note: The modders who have made these custom characters also created the download links that you see here. They are responsible for keeping those links active. If you find a dead link, contact the creator._
+***
+<p align="center"><a href="https://bit.ly/3FnKaIU">
+<img src="https://cdn.discordapp.com/attachments/961377168980582420/983885966454456360/unknown.png"width="50%"></a> <br> <b>by MysticMismagius, Princess Peachy ❤️, and Professor Nimb</b>
 
-Character modding has been pioneered by Princess Peachy ❤️, so most of the character mods are made by them. In time, character mods made by more people will be released.
-
+This is the first full character mod roster, replacing every Dragon Quest character in the vanilla game with a different Mario character. This pack introduces Boo, Toadette, Hammer Bro, Luma, Kamek, Dry Bones, Shy Guy, Koopa Troopa, Dixie Kong, Petey Piranha, King Boo, Rosalina, and Pauline to Fortune Street, using models and animations from Nintendo Switch games. 
+***
 [Peach Animation Upgrade by Princess Peachy ❤️:](Link not available) Ever thought that Peach's animations were kind of... lacking? If you have, this is the mod for you. Peach is still Peach, but this version uses the more dynamic animations from Mario Party 9.
 
 [White Mage over Dragonlord by Princess Peachy ❤️:](Link not available) Fortune Street Wii wasn't the first game in which Nintendo and Square Enix collaborated, and it wouldn't be the last. The White Mage model and animations in this mod comes from another collaboration between the two companies: Mario Sports Mix.
