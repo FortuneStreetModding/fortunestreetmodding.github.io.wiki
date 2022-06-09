@@ -7,8 +7,8 @@
 
 This is the first full character mod roster, replacing every Dragon Quest character in the vanilla game with a different Mario character. This pack introduces Boo, Toadette, Hammer Bro, Luma, Kamek, Dry Bones, Shy Guy, Koopa Troopa, Dixie Kong, Petey Piranha, King Boo, Rosalina, and Pauline to Fortune Street, using models and animations from Nintendo Switch games. 
 ***
-[Peach Animation Upgrade by Princess Peachy ❤️:](Link not available) Ever thought that Peach's animations were kind of... lacking? If you have, this is the mod for you. Peach is still Peach, but this version uses the more dynamic animations from Mario Party 9.
+[Peach Animation Upgrade by Princess Peachy ❤️:](https://drive.google.com/file/d/1Ewi4Mlj7ka_bn-2wbtxSn-_J0VK9TjQF/view?usp=sharing) Ever thought that Peach's animations were kind of... lacking? If you have, this is the mod for you. Peach is still Peach, but this version uses the more dynamic animations from Mario Party 9.
 
-[White Mage over Dragonlord by Princess Peachy ❤️:](Link not available) Fortune Street Wii wasn't the first game in which Nintendo and Square Enix collaborated, and it wouldn't be the last. The White Mage model and animations in this mod comes from another collaboration between the two companies: Mario Sports Mix.
+[White Mage over Dragonlord by Princess Peachy ❤️:](https://drive.google.com/file/d/1RdYeuxtwW3j6nGZhnbs7I6rlnLnINMUT/view?usp=sharing) Fortune Street Wii wasn't the first game in which Nintendo and Square Enix collaborated, and it wouldn't be the last. The White Mage model and animations in this mod comes from another collaboration between the two companies: Mario Sports Mix. This mod only comes with a .brres file, and does not have edited icons or text.
 
 [Black Mage by RobinFTW#4936:](https://drive.google.com/drive/folders/19KXGHo4bP9sz9LiqI98MucV5sjYrhqtg?usp=sharing) A Black Mage from Mario Sports Mix, to go with the white one. Comes with two palettes: a regular palette which goes over Yangus and a red palette which goes over Stella.
