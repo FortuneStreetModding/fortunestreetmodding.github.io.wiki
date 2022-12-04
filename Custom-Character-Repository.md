@@ -4,7 +4,7 @@
 ***
 <p align="center"><a href="https://bit.ly/3FnKaIU">
 <img src="https://cdn.discordapp.com/attachments/961377168980582420/983885966454456360/unknown.png"width="50%"></a> <br> <b>by MysticMismagius, Princess Peachy ❤️, and Professor Nimb </b>
-<p align="center"><a href="https://bit.ly/3FnKaIU">[DOWNLOAD HERE!]</p>
+<p align="center"><a href="https://bit.ly/3FnKaIU"><b>[DOWNLOAD HERE!]</b></p>
 
 This is the first full character mod roster, replacing every Dragon Quest character in the vanilla game with a different Mario character. This pack introduces Boo, Toadette, Hammer Bro, Luma, Kamek, Dry Bones, Shy Guy, Koopa Troopa, Dixie Kong, Petey Piranha, King Boo, Rosalina, and Pauline to Fortune Street, using models and animations from Nintendo Switch games. 
 ***
