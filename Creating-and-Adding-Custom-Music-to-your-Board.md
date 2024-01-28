@@ -136,7 +136,7 @@ This command will take your input `.wav` file and export it to a `.brstm` file n
 > [!TIP]
 > We specify the loop point as 0 because we've already clipped this file to its desired loop. If you did not do this, though, then this number should represent the sample on which you want to loop.
 
-### Testing your .brstm file on Mac/Linux
+### Testing your .brstm file
 So how do we test that this file sounds OK and is looping correctly on Mac and Linux? It turns out, there is a web-based `.brstm` player called Nikku that can help us with this.
 
 Go to the Nikku .brstm player page (https://kenrick95.github.io/nikku/) and upload your new `.brstm` file. Does it work? Does it loop correctly?
