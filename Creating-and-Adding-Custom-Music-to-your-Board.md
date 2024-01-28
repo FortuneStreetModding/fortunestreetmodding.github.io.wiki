@@ -84,7 +84,10 @@ Now, you can hear your loop by playing in Looping mode with **Shift + Z**. If yo
 If the loop works properly, then you're ready to export your file!
 
 ### Exporting to .wav format
-When you're ready, go to **File > Export > Export as WAV**. If you are following this guide verbatim, save the file somewhere with the filename `rigil_kent.wav`. Otherwise, name the file however you please and **click OK** on the metadata screen -- metadata does not matter for our purposes.
+When you're ready, go to **File > Export Audio**. Make sure **Format** is set to **WAV (Microsoft)**, and set **Sample Rate** to **32000kHz**. If you are following this guide verbatim, save the file somewhere with the filename `rigil_kent.wav`. Otherwise, name the file however you please and **click OK** on the metadata screen -- metadata does not matter for our purposes.
+
+> [!IMPORTANT]
+> Please set your music to 32000kHz to help us keep download times short.
 
 Now, move onto the next section.
 * Windows users: [Creating the .brstm file in BrawlCrate](#creating-the-.brstm-file-in-BrawlCrate)
@@ -103,6 +106,9 @@ On this screen, our objective will be to configure a seamless loop that will pla
 ![image](https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image085.png)
 
 For this song, the values of **0 for Start** and **4771943 for End** will provide the seamless loop that we are looking for. If you check the Loop box in the lower-left corner, then move the playback marker somewhere between the start and end values, you can test the loop for yourself. Click **Okay** when you are satisfied with the result. 
+
+> [!IMPORTANT]
+> The screenshot above shows a frequency of 48000kHz, but please do not do this -- please set your music to 32000kHz to help us keep download times short.
 
 Test your new file in the main window to see how you did. 
 
