@@ -31,10 +31,10 @@ However, we split by Operating System at the `.brstm` level. This is because Win
 > The OpenRevolution team has stated that they plan to one day have a GUI frontend, so this guide may eventually be able to be re-written to use it on all platforms.
 
 ## Getting Started
-Custom music is an important aspect in making new boards and backgrounds feel new. In the original game, arcade, auction, stockbroker, and venture card themes were global, but CSMM has now enabled these (and many other) themes to be set on a per-board or per-background basis. CSMM also now allows a single board to multiple themes representing different switch states! Therefore, you can now set many tracks for a single board if you want to. Though this guide focuses largely on the creation of a single track, we list the various different themes that are possible to set in your board's Descriptor file in the [Descriptor Music Key Reference](#descriptor-music-key-reference) section below.
+Custom music is an important aspect in making new boards and backgrounds feel new. In the original game, arcade, auction, stockbroker, and venture card music tracks were global, but CSMM has now enabled these (and many other) music tracks to be set on a per-board or per-background basis. CSMM also now allows a single board to use multiple varying tracks for different switch states! Therefore, you can now set many tracks for a single board if you want to. Though this guide focuses largely on the creation of a single track, we list the various different tracks that are possible to set in your board's Descriptor file in the [Descriptor Music Key Reference](#descriptor-music-key-reference) section below.
 
 > [!WARNING]
-> Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Even if the legal aspect of it does not apply to you, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
+> Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Irrespective of legality, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
 
 ## Importing a track to Audacity
 Let's finally get to creating a track! For this guide, I'll use a personal favorite of mine. If you want to follow this guide in a 1:1 fashion, grab Rigil Kent System from the [Star Cruiser for Sharp X68000 soundtrack](https://downloads.khinsider.com/game-soundtracks/album/star-cruiser-x68000) over at KHInsider. Otherwise, you are welcome to use whatever music you would like, being sure to follow this guide only generally as specifics pertaining to the song will not apply to you.
@@ -55,7 +55,7 @@ This track, like most, has a negligible silence to start it, which will result i
 
 ### Finding the loop points
 > [!NOTE]
-> Windows users have the luxury of using BrawlCrate for this, which makes life a little easier in a number of ways. If you are a Windows user  and wish to use BrawlCrate for this part, you should skip to the [Exporting to .wav format](#exporting-to-wav-format) section of this guide. For everyone else, read on.
+> Windows users have the luxury of using BrawlCrate for this, which makes life a little easier in a number of ways. If you are a Windows user and wish to use BrawlCrate for this part, you should skip to the [Exporting to .wav format](#exporting-to-wav-format) section of this guide. For everyone else, read on.
 
 Now that the track is imported, we're ready to start searching for the loop. Select All with **Ctrl + A**, and click play. Listen to the first two minutes of the track and think about how this would sound looped. For a small challenge, see if you can pinpoint the approximate loop point of this track before reading to the next section! You probably can. I give you the answer in just a second, but being able to do this is the first step.
 
@@ -76,7 +76,7 @@ Once you are satisfied that you've found it, press **Shift + K** to select the r
 
 Now, you can hear your loop by playing in Looping mode with **Shift + Z**. If you need to make changes, you can press **Ctrl + Z** to Undo.
 > [!TIP]
-> Notice how the counters at the bottom of the last screenshot are in minutes and seconds, while in previous screenshots it showed in minutes and seconds. The arrow to the right of these counters allow you to change how they display time. This means you can change them all to samples if you'd like to work natively in the unit of measurement that BrawlCrate and OpenRevolution do.
+> Notice how the counters at the bottom of the last screenshot are in samples, while in previous screenshots it showed in minutes and seconds. The arrow to the right of these counters allow you to change how they display time. This means you can change them all to samples if you'd like to work natively in the unit of measurement that BrawlCrate and OpenRevolution do.
 
 > [!TIP]
 > You can also work entirely non-destructively by simply noting the sample counts for Loop Begin and Loop End and passing those values along with your .wav file to one of those applications to let them handle looping.
