@@ -24,7 +24,8 @@ This guide uses Audacity, which can be downloaded for all platforms at https://w
 However, we split by Operating System at the `.brstm` level. This is because Windows users can use a nice GUI method, whereas Mac and Linux users have to get their hands dirty with the command-line. This guide covers both scenarios, so grab whichever file is relevant to your setup.
 
 * BrawlCrate (Windows): https://github.com/soopercool101/BrawlCrate/releases
-* OpenRevolution (Mac and Linux) users must build from source: https://github.com/ic-scm/openrevolution
+* OpenRevolution (Mac and Linux) https://github.com/ic-scm/openrevolution
+  * OpenRevolution must be built from source, and this process is covered in the [Building OpenRevolution](#building-openrevolution) section.
 
 > [!NOTE]
 > The OpenRevolution team has stated that they plan to one day have a GUI frontend, so this guide may eventually be able to be re-written to use it on all platforms.
@@ -111,11 +112,11 @@ This is honestly easier than it sounds, but you will need to get your hands dirt
 * Open the Terminal of your choice. On Mac, you can simply press Cmd + Space and type Terminal, then press enter.
 * Clone the OpenRevolution GitHub repository by pasting in `git clone git@github.com:ic-scm/openrevolution.git`  and pressing enter.
 * Type `cd openrevolution` to enter the repository.
-* Type `./build.sh` to build the OpenRevolution.
+* Type `./build.sh` to build OpenRevolution.
 
 From here you can use OpenRevolution commands in your Terminal.
 > [!TIP]
-> You might want to move this folder somewhere you'll be able to keep track of it, then open a new Terminal in that location. This way, you won't have to reconfigure OpenRevolution when you want to make music in the future! It's out of scope for this guide, but if you [add this directory to your system's PATH](https://linuxize.com/post/how-to-add-directory-to-path-in-linux/), you'll be able to call `brstm_converter` from anywhere, not just it's directory.
+> You might want to move this folder somewhere you'll be able to keep track of it, then open a new Terminal in that location. This way, you won't have to reconfigure OpenRevolution when you want to make music in the future! It's out of scope for this guide, but if you [add this directory to your system's PATH](https://linuxize.com/post/how-to-add-directory-to-path-in-linux/), you'll be able to call `brstm_converter` from anywhere, not just its directory.
 
 ### Converting your music to .brstm
 With your terminal in the same path as the previous step, perform the following steps:
