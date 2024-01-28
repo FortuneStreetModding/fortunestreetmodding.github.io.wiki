@@ -6,7 +6,7 @@ There are currently nine guides in this wiki:
 * [CSMM User Manual](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/CSMM-User-Manual)
 * [Fortune Avenue User Manual](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Fortune-Avenue-User-Manual)
 * [Getting Started with the Fortune Street Filesystem](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Getting-Started-with-the-Fortune-Street-Filesystem)
-* [Creating Custom Looping Music with Audacity and BrawlCrate](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate)
+* [Creating and Adding Custom Music to your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-and-Adding-Custom-Music-to-your-Board)
 * [Creating Custom Environments with Blender and BrawlCrate](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Environments-with-Blender-and-BrawlCrate)
 * [Assembly Hacking Reference](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Assembly-Hacking-Reference)
 * [Main.dol Editing Guide](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Main.dol-Editing-Guide)
