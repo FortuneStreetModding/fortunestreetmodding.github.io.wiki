@@ -133,7 +133,7 @@ In all, your command should look something like this:
 This command will take your input `.wav` file and export it to a `.brstm` file next to where your `.wav` file is saved. 
 
 > [!NOTE]
-> The above command specifies the loop flag `-l 0`. If your music a track that is not intended to loop (such as a Take-A-Break theme), be sure to omit this.
+> The above command specifies the loop flag `-l 0`. If your music is a track that is not intended to loop (such as a Take-A-Break theme), be sure to omit this.
 
 > [!TIP]
 > We specify the loop point as 0 because we've already clipped this file to its desired loop. If you did not do this, though, then this number should represent the sample on which you want to loop.
