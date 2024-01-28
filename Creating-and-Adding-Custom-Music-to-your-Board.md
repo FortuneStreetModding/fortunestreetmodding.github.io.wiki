@@ -54,7 +54,7 @@ This track, like most, has a negligible silence to start it, which will result i
 
 ### Finding the loop points
 > [!NOTE]
-> Windows users have the luxury of using BrawlCrate for this, which makes life a little easier in a number of ways. If you are a Windows user  and wish to use BrawlCrate for this part, you should skip to the next section of this guide: [Exporting to .wav format](#exporting-to-.wav-format). For everyone else, read on.
+> Windows users have the luxury of using BrawlCrate for this, which makes life a little easier in a number of ways. If you are a Windows user  and wish to use BrawlCrate for this part, you should skip to the [Exporting to .wav format](#exporting-to-.wav-format) section of this guide. For everyone else, read on.
 
 Now that the track is imported, we're ready to start searching for the loop. Select All with **Ctrl + A**, and click play. Listen to the first two minutes of the track and think about how this would sound looped. For a small challenge, see if you can pinpoint the approximate loop point of this track before reading to the next section! You probably can. I give you the answer in just a second, but being able to do this is the first step.
 
