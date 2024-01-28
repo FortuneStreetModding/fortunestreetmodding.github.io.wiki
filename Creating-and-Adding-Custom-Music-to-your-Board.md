@@ -53,7 +53,7 @@ This track, like most, has a negligible silence to start it, which will result i
 
 ![image](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/c64d3cc5-f79d-4a90-8ce3-57cf0265a994)
 
-### Finding the loop
+### Finding the loop points
 > [!NOTE]
 > Windows users have the luxury of using BrawlCrate for this, which makes life a little easier in a number of ways. If you are a Windows user  and wish to use BrawlCrate for this part, you should skip to the next section of this guide: [Exporting to .wav format](#exporting-to-.wav-format). For everyone else, read on.
 
