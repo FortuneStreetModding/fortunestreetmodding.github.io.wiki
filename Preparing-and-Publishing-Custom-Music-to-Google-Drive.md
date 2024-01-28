@@ -13,7 +13,7 @@ We hope to automate this process to some degree in the future, but in the meanti
 > Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Even if the legal aspect of it does not apply to you, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
 
 ### Prepare your .zip music bundle
-* Create your custom music, if you have not done so already. If you need guidance on this, please see our guide called #Creating and Adding Custom Music to your Board.
+* Create your custom music, if you have not done so already. If you need guidance on this, please see our guide called [Creating and Adding Custom Music to your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-and-Adding-Custom-Music-to-your-Board).
 * Gather your custom music ( `.brstm`)  files and zip them together. Name this zip file `<board_name>.music.zip`, where `<board_name>` matches the folder name containing your actual board files.
 
 ### Upload your music to Google Drive
