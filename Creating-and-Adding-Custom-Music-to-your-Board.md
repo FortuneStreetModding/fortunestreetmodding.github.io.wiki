@@ -127,6 +127,7 @@ With your terminal in the same path as the previous step, perform the following 
 * Finally, type another space, followed by the looping flag `-l`, followed by one more space, then the number `0`.
 
 In all, your command should look something like this:
+
 `./brstm_converter /Users/username/Desktop/rigil_kent.wav -o /Users/username/Desktop/rigil_kent.brstm -l 0`
 
 This command will take your input `.wav` file and export it to a `.brstm` file next to where your `.wav` file is saved. 
