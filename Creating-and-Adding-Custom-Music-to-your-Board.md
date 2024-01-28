@@ -1,10 +1,10 @@
 ### Table of Contents
 * [Prerequisites](#prerequisites)
 * [Getting Started](#getting-started)
-  * [Importing a track to Audacity](#importing-a-track-to-audacity)
-    * [Normalizing volume levels](#normalizing-volume-levels)
-    * [Removing the starting silence](#removing-the-starting-silence)
-    * [Finding the loop points](#finding-the-loop-points)
+* [Importing a track to Audacity](#importing-a-track-to-audacity)
+  * [Normalizing volume levels](#normalizing-volume-levels)
+  * [Removing the starting silence](#removing-the-starting-silence)
+  * [Finding the loop points](#finding-the-loop-points)
   * [Exporting to .wav format](#exporting-to-wav-format)
 * [Conversion to .brstm with BrawlCrate](#conversion-to-brstm-with-brawlcrate)
   * [Creating the .brstm file](#creating-the-brstm-file)
@@ -80,9 +80,9 @@ Now, you can hear your loop by playing in Looping mode with **Shift + Z**. If yo
 > [!TIP]
 > You can also work entirely non-destructively by simply noting the sample counts for Loop Begin and Loop End and passing those values along with your .wav file to one of those applications to let them handle looping.
 
-If the loop works properly, then you're ready to skip to the next section!
+If the loop works properly, then you're ready to export your file!
 
-## Exporting to .wav format
+### Exporting to .wav format
 When you're ready, go to **File > Export > Export as WAV**. If you are following this guide verbatim, save the file somewhere with the filename `rigil_kent.wav`. Otherwise, name the file however you please and **click OK** on the metadata screen -- metadata does not matter for our purposes.
 
 Now, move onto the next section.
