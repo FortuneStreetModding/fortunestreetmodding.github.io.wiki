@@ -3,7 +3,7 @@
 * [Getting Started](#getting-started)
 * [Importing a track to Audacity](#importing-a-track-to-audacity)
   * [Normalizing volume levels](#normalizing-volume-levels)
-  * [Removing the starting silence](#removing-the-starting-silence)
+  * [Removing the silence at the start of the file](#removing-the-silence-at-the-start-of-the-file)
   * [Finding the loop points](#finding-the-loop-points)
   * [Exporting to .wav format](#exporting-to-wav-format)
 * [Conversion to .brstm with BrawlCrate](#conversion-to-brstm-with-brawlcrate)
@@ -43,7 +43,7 @@ Let's finally get to creating a track! For this guide, I'll use a personal favor
 Save the above file somewhere (`.flac` and `.mp3` files both work), then **open it in Audacity**. Press **Ctrl + A** to select the entirety of the waveform, then go to **Effect > Normalize** and set **Normalize peak amplitude to 0.0 dB**, then click **OK**.
 ![Screenshot of the Normalize panel](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/b6cf5371-44a2-4345-8eeb-6f1172a75c7f)
 
-### Removing the starting silence
+### Removing the silence at the start of the file
 This track, like most, has a negligible silence to start it, which will result in a gap if we try to use the beginning of the track as a loop point. This step will not apply when the loop start is further along in the song, after some intro or something. But in this case, we want to remove this gap. To do so, move and zoom as necessary to the very beginning of the track, and select the bit before the waveform begins. Press **DELETE** on your keyboard to remove it. The following image shows what this looks like when it's selected.
 
 > [!TIP]
