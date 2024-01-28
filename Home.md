@@ -2,7 +2,7 @@ Welcome to the fortunestreetmodding.github.io wiki!
 
 This wiki is under construction, as we work to update the old modding tutorials from the [Fortune Avenue wiki.](https://github.com/FortuneStreetModding/fortune-avenue-qt/wiki)
 
-There are currently twelve guides in this wiki:
+There are currently eleven guides in this wiki:
 * [CSMM User Manual](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/CSMM-User-Manual)
 * [Fortune Avenue User Manual](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Fortune-Avenue-User-Manual)
 * [Getting Started with the Fortune Street Filesystem](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Getting-Started-with-the-Fortune-Street-Filesystem)
