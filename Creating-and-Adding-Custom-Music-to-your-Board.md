@@ -177,34 +177,34 @@ There are a plethora of different keys you can set music for, too. Please see th
 
 ## Descriptor Music Key Reference
 The keys you can specify are as follows:
-| Key                  | Type           |
-|:---------------------|:---------------|
-| download             | single or list |
-| map                  | single or list |
-| auction              | single         |
-| badVentureCard       | single         |
-| bankruptcy           | single         |
-| dartOfGold           | single         |
-| domination           | single         |
-| forcedBuyout         | single         |
-| guestAppear          | single         |
-| guestLeave           | single         |
-| memoryBlock          | single         |
-| promotionMario       | single         |
-| promotionDragonQuest | single         |
-| promotionMii         | single         |
-| roundTheBlocks       | single         |
-| roundTheBlocks777    | single         |
-| roundTheBlocksWin    | single         |
-| slurpodromeRace      | single         |
-| slurpodromeSelect    | single         |
-| slurpodromeStart     | single         |
-| slurpodromeWin       | single 	|
-| stock                | single 	|
-| takeAbreak           | single		|
-| targetMet            | single 	|
-| ventureCards         | single		|
-| win                  | single 	| 
+| Key                  | Type           | What is it?       |
+|:---------------------|:---------------|:------------------|
+| download             | single or list | The music archive download link(s).                  |
+| map                  | single or list | The main board BGMs. If specified as a list, the themes will represent each switch state. |
+| auction              | single         | Plays during Auctions. |
+| badVentureCard       | single         | Plays when venture cards 13 and 103 are drawn. |
+| bankruptcy           | single         | Plays when a player becomes bankrupt. |
+| dartOfGold           | single         | Plays during Dart of Gold. |
+| domination           | single         | Plays when a player purchases all shops in a district.|
+| forcedBuyout         | single         | Plays when a player forcibly buys another player's shop. Also plays for venture cards 65, 79, 98. |
+| guestAppear          | single         | Plays when a guest (Goodybag, Healslime, or Lakitu) arrives. |
+| guestLeave           | single         | Plays when a guest (Goodybag, Healslime, or Lakitu) leaves.  |
+| memoryBlock          | single         | Plays during Memory Block. |
+| promotionMario       | single         | Plays when a Mario-based character gets a promotion. |
+| promotionDragonQuest | single         | Plays when a Dragon Quest-based character gets a promotion.|
+| promotionMii         | single         | Plays when a Mii-based character gets a promotion. |
+| roundTheBlocks       | single         | Plays during Round the Blocks. |
+| roundTheBlocks777    | single         | Plays when a player wins at least one row of 777s in Round the Blocks. |
+| roundTheBlocksWin    | single         | Plays when the player wins a non-jackpot prize in Round the Blocks. |
+| slurpodromeRace      | single         | Plays during the Slurpodrome race. |
+| slurpodromeSelect    | single         | Plays while players are able to select their Slimes in Slurpodrome. |
+| slurpodromeStart     | single         | The starting fanfare of the race in Slurpodrome. Plays between Select and Race. |
+| slurpodromeWin       | single 	| Plays at the end of the Slurpodrome Race, regardless of who wins. |
+| stock                | single 	| The stockbroker theme. Plays on the Buy/Sell stock screen. |
+| takeAbreak           | single		| The Take-A-Break theme. Plays when a player lands on a Take-A-Break square or pulls cards 9 or 34. |
+| targetMet            | single 	| Plays when a player has reached the Target Amount, but has not yet returned to the bank. |
+| ventureCards         | single		| Plays while the Venture Card Selection screen is activated. |
+| win                  | single 	| The game's ending fanfare. Plays both during the congratulations screen and the statistics screens that follow. |
 
 Keys marked as type `single` can only ever accept a single value, whereas keys that can also be a list can accept multiple values using the `.yaml` array syntax.
 
