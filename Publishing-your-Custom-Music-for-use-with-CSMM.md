@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Preparing your .zip music bundle](#preparing-your-zip-music-bundle)
 * [Uploading your music to Google Drive](#uploading-your-music-to-google-drive)
-* [Updating the Descriptor file](#updating-the-descriptor-file)
+* [Updating the descriptor file](#updating-the-descriptor-file)
   * [Adding the download link](#adding-the-download-link)
   * [Adding music entries](#adding-music-entries)
 * [Fin!](#fin)
@@ -24,7 +24,7 @@ We hope to automate this process to some degree in the future, but in the meanti
 * Copy the resulting output link. 
 * Inspect this link. If it does not contain the string `&confirm=1`, add it to the end of the link, and copy it again. It is now in the format we are looking for.
 
-### Updating the Descriptor file
+### Updating the descriptor file
 #### Adding the download link
 * Open your `.yaml` Descriptor file and add the link you copied at the end of Step 1. The format should look like so, but be sure to swap in your own link:
 ```yml
