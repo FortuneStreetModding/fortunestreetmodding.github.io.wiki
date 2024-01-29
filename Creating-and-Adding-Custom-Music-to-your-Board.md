@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Prerequisites](#prerequisites)
 * [Getting Started](#getting-started)
-* [Importing a track to Audacity](#importing-a-track-to-audacity)
+* [Importing a Track to Audacity](#importing-a-track-to-audacity)
   * [Normalizing volume levels](#normalizing-volume-levels)
   * [Removing the silence at the start of the file](#removing-the-silence-at-the-start-of-the-file)
   * [Finding the loop points](#finding-the-loop-points)
@@ -36,7 +36,7 @@ Custom music is an important aspect in making new boards and backgrounds feel ne
 > [!WARNING]
 > Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Irrespective of legality, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
 
-## Importing a track to Audacity
+## Importing a Track to Audacity
 Let's finally get to creating a track! For this guide, I'll use a personal favorite of mine. If you want to follow this guide in a 1:1 fashion, grab Rigil Kent System from the [Star Cruiser for Sharp X68000 soundtrack](https://downloads.khinsider.com/game-soundtracks/album/star-cruiser-x68000) over at KHInsider. Otherwise, you are welcome to use whatever music you would like, being sure to follow this guide only generally as specifics pertaining to the song will not apply to you.
 
 ### Normalizing volume levels
@@ -149,7 +149,7 @@ So how do we test that this file sounds OK and is looping correctly on Mac and L
 
 Go to the Nikku .brstm player page (https://kenrick95.github.io/nikku/) and upload your new `.brstm` file. Does it work? Does it loop correctly?
 
-## Adding Music to your descriptor File
+## Adding Music to your Descriptor File
 Now that you have a `.brstm` music file, it's time to add it to your board's descriptor file. Thankfully, this is really easy! The file in the previous sections of the guide was intended to be a map theme, so the last thing we need to do before we can add it to our descriptor file is set its volume.
 
 ### Setting the volume
