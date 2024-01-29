@@ -2,6 +2,8 @@
 Some summary.
 
 ### Table of Contents
+* [Summary](#summary)
+  * [Table of Contents](#table-of-contents)
 * [Prerequisites](#prerequisites)
 * [Getting Started](#getting-started)
 * [Importing a Track to Audacity](#importing-a-track-to-audacity)
@@ -22,7 +24,7 @@ Some summary.
 * [Descriptor Music Key Reference](#descriptor-music-key-reference)
 * [Next Steps](#next-steps)
 
-### Prerequisites
+## Prerequisites
 This guide uses Audacity, which can be downloaded for all platforms at https://www.audacityteam.org/download
 However, we split by Operating System at the `.brstm` level. This is because Windows users can use a nice GUI method, whereas Mac and Linux users have to get their hands dirty with the command-line. This guide covers both scenarios, so grab whichever file is relevant to your setup.
 
