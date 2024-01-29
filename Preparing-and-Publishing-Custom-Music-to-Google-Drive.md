@@ -1,8 +1,9 @@
 ### Table of Contents
 * [Preparing your .zip music bundle](#preparing-your-zip-music-bundle)
 * [Uploading your music to Google Drive](#uploading-your-music-to-google-drive)
-* [Adding the download link to your Descriptor file](#adding-the-download-link-to-your-descriptor-file)
-* [Adding music entries to your Descriptor file](#adding-music-entries-to-your-descriptor-file)
+* [Updating the Descriptor file](#updating-the-descriptor-file)
+  * [Adding the download link](#adding-the-download-link)
+  * [Adding music entries](#adding-music-entries)
 * [Fin!](#fin)
 
 This guide walks you through the steps to create a `.zip` music bundle, and upload it to Google Drive. GDrive is used as a backup when the primary download link does not work, as well as simply a method of getting the music bundle to us to upload to the primary server.
@@ -23,15 +24,23 @@ We hope to automate this process to some degree in the future, but in the meanti
 * Copy the resulting output link. 
 * Inspect this link. If it does not contain the string `&confirm=1`, add it to the end of the link, and copy it again. It is now in the format we are looking for.
 
-### Adding the download link to your Descriptor file
+### Updating the Descriptor file
+#### Adding the download link
 * Open your `.yaml` Descriptor file and add the link you copied at the end of Step 1. The format should look like so, but be sure to swap in your own link:
-
 ```yml
 music:
   download: https://drive.google.com/uc?export=download&id=<some_id_value_here>&confirm=1
 ```
-### Adding music entries to your Descriptor file
-This was covered in the guide called [Creating and Adding Custom Music to your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-and-Adding-Custom-Music-to-your-Board). Please follow the steps in that guide for assistance in fulfilling this step.
+#### Adding music entries
+These can be added much in the same way as the `download` key was. You can add songs to your Descriptor file using keys that describe when they should play, like so:
+```yml
+music:
+  download: https://drive.google.com/uc?export=download&id=<some_id_value_here>&confirm=1
+  map: rigil_kent.80
+  auction: broker.85
+  stock: great_red_spot.70
+```
+This was covered more thoroughly in the guide, [Creating and Adding Custom Music to your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-and-Adding-Custom-Music-to-your-Board). That guide also contains a full reference for Descriptor keys, which can come in very handy when trying to determine how to customize a specific aspect of your board's presentation.
 
 ### Fin!
 Once you have reached this point, you're good to go! Try loading the bundle into CSMM and creating an image with it to see if it works.
