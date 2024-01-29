@@ -1,8 +1,8 @@
 ### Table of Contents
-* [Preparing your .zip music bundle](#prepare-your-zip-music-bundle)
-* [Uploading your music to Google Drive](#upload-your-music-to-google-drive)
-* [Adding the download link to your Descriptor (.yaml) file](#add-the-download-link-to-your-descriptor-yaml-file)
-* [Adding music entries to your Descriptor file](#add-music-entries-to-your-descriptor-file)
+* [Preparing your .zip music bundle](#preparing-your-zip-music-bundle)
+* [Uploading your music to Google Drive](#uploading-your-music-to-google-drive)
+* [Adding the download link to your Descriptor (.yaml) file](#adding-the-download-link-to-your-descriptor-yaml-file)
+* [Adding music entries to your Descriptor file](#adding-music-entries-to-your-descriptor-file)
 * [Fin!](#fin)
 
 This guide walks you through the steps to create a `.zip` music bundle, and upload it to Google Drive. GDrive is used as a backup when the primary download link does not work, as well as simply a method of getting the music bundle to us to upload to the primary server.
