@@ -11,7 +11,7 @@ This guide walks you through the steps to create a `.zip` music bundle, and uplo
 We hope to automate this process to some degree in the future, but in the meantime, this guide is intended to help you through the process of doing this manually.
 
 > [!WARNING]
-> Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Even if the legal aspect of it does not apply to you, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
+> Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Irrespective of legality, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
 
 ## Preparing your .zip Music Bundle
 * Create your custom music, if you have not done so already. If you need guidance on this, please see the our guide, [Creating Custom Music for your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Music-for-your-Board).
