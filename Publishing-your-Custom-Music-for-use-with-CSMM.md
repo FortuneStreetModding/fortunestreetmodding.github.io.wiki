@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 * [Preparing your .zip Music Bundle](#preparing-your-zip-music-bundle)
 * [Uploading your Music to Google Drive](#uploading-your-music-to-google-drive)
 * [Updating the Descriptor File](#updating-the-descriptor-file)
