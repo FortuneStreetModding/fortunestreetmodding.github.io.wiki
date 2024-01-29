@@ -1,11 +1,7 @@
-## Summary
-Now that you've made a board that you like, you're ready to upload it for others to play! This guide explains how to do so. If your board does not use custom music, then you can skip directly to Step 2, Cleaning up your board's directory.
-
 ### Table of Contents
-* [Summary](#summary)
-  * [Table of Contents](#table-of-contents)
+* [Table of Contents](#table-of-contents)
 * [Steps](#steps)
-  * [Step 1: Prepare and publish your custom music](#step-1-prepare-and-publish-your-custom-music)
+  * [Step 1: Publish any custom music you've created to Google Drive](#step-1-publish-any-custom-music-youve-created-to-google-drive)
   * [Step 2: Clean up your board's directory](#step-2-clean-up-your-boards-directory)
   * [Step 3: Create a fork of the fortunestreetmodding.github.io repo](#step-3-create-a-fork-of-the-fortunestreetmodding-github-io-repo)
   * [Step 4: Create a Pull Request with your new content](#step-4-create-a-pull-request-with-your-new-content)
@@ -13,10 +9,12 @@ Now that you've made a board that you like, you're ready to upload it for others
 * [Next Steps](#next-steps)
 
 ## Steps
-### Step 1: Prepare and publish your custom music. 
-Thankfully, this part has a full guide dedicated to it. If you haven't done so already, please follow the steps in the following guide:
+### Step 1: Publish any custom music you've created to Google Drive 
+If you haven't done so already, please follow the steps in the following guide to create a music .zip archive and upload it to Google Drive:
 
-* [Preparing and Publishing Custom Music to Google Drive](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Preparing-and-Publishing-Custom-Music-to-Google-Drive).
+* [Publishing Custom Music to Google Drive](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Publishing-Custom-Music-to-Google-Drive).
+
+If your board does not use custom music, then you can skip directly to Step 2.
 
 ### Step 2: Clean up your board's directory.
 Now that the music files are in Google Drive, you can remove those from the directory. The background is also hosted elsewhere, so you can remove those files too. When finished, you should be left with only  `.yaml`, `.frb`, `.png`, and `.webp` files.
