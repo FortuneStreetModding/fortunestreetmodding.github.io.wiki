@@ -1,7 +1,7 @@
 ### Table of Contents
-* [Preparing your .zip music bundle](#preparing-your-zip-music-bundle)
-* [Uploading your music to Google Drive](#uploading-your-music-to-google-drive)
-* [Updating the descriptor file](#updating-the-descriptor-file)
+* [Preparing your .zip Music Bundle](#preparing-your-zip-music-bundle)
+* [Uploading your Music to Google Drive](#uploading-your-music-to-google-drive)
+* [Updating the Descriptor File](#updating-the-descriptor-file)
   * [Adding the download link](#adding-the-download-link)
   * [Adding music entries](#adding-music-entries)
 * [Fin!](#fin)
@@ -13,18 +13,18 @@ We hope to automate this process to some degree in the future, but in the meanti
 > [!WARNING]
 > Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Even if the legal aspect of it does not apply to you, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
 
-### Preparing your .zip music bundle
+### Preparing your .zip Music Bundle
 * Create your custom music, if you have not done so already. If you need guidance on this, please see our guide called [Creating and Adding Custom Music to your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-and-Adding-Custom-Music-to-your-Board).
 * Gather your custom music ( `.brstm`)  files and zip them together. Name this zip file `<board_name>.music.zip`, where `<board_name>` matches the folder name containing your actual board files.
 
-### Uploading your music to Google Drive
+### Uploading your Music to Google Drive
 * Upload the `.zip` file to Google Drive.
 * In Google Drive, right-click the `.zip` file and click **Get Link**.
 * Go to https://sites.google.com/site/gdocs2direct/ and paste your link in. 
 * Copy the resulting output link. 
 * Inspect this link. If it does not contain the string `&confirm=1`, add it to the end of the link, and copy it again. It is now in the format we are looking for.
 
-### Updating the descriptor file
+### Updating the Descriptor File
 #### Adding the download link
 * Open your `.yaml` Descriptor file and add the link you copied at the end of Step 1. The format should look like so, but be sure to swap in your own link:
 ```yml
