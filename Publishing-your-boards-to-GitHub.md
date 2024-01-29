@@ -14,7 +14,9 @@ Now that you've made a board that you like, you're ready to upload it for others
 
 ## Steps
 ### Step 1: Prepare and publish your custom music. 
-Thankfully, this part has a full guide dedicated to it. If you haven't done so already, please follow the steps in [Preparing and Publishing Custom Music to Google Drive](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Preparing-and-Publishing-Custom-Music-to-Google-Drive).
+Thankfully, this part has a full guide dedicated to it. If you haven't done so already, please follow the steps in the following guide:
+
+* [Preparing and Publishing Custom Music to Google Drive](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Preparing-and-Publishing-Custom-Music-to-Google-Drive).
 
 ### Step 2: Clean up your board's directory.
 Now that the music files are in Google Drive, you can remove those from the directory. The background is also hosted elsewhere, so you can remove those files too. When finished, you should be left with only  `.yaml`, `.frb`, `.png`, and `.webp` files.
