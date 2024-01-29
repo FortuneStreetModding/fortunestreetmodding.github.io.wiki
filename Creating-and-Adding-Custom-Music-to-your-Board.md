@@ -199,11 +199,12 @@ The keys you can specify are as follows:
 | slurpodromeRace      | single         |
 | slurpodromeSelect    | single         |
 | slurpodromeStart     | single         |
-| slurpodromeWin       | single 		 		|
-| takeAbreak           | single					 |
-| targetMet            | single 			 	|
-| ventureCards         | single					 |
-| win                  | single 			 	| 
+| slurpodromeWin       | single 	|
+| stock                | single 	|
+| takeAbreak           | single		|
+| targetMet            | single 	|
+| ventureCards         | single		|
+| win                  | single 	| 
 
 Keys marked as type `single` can only ever accept a single value, whereas keys that can also be a list can accept multiple values using the `.yaml` array syntax.
 
