@@ -31,7 +31,7 @@ However, we split by Operating System at the `.brstm` level. This is because Win
 > The OpenRevolution team has stated that they plan to one day have a GUI frontend, so this guide may eventually be able to be re-written to use it on all platforms.
 
 ## Getting Started
-Custom music is an important aspect in making new boards and backgrounds feel new. In the original game, arcade, auction, stockbroker, and venture card music tracks were global, but CSMM has now enabled these (and many other) music tracks to be set on a per-board or per-background basis. CSMM also now allows a single board to use multiple varying tracks for different switch states! Therefore, you can now set many tracks for a single board if you want to. Though this guide focuses largely on the creation of a single track, we list the various different tracks that are possible to set in your board's Descriptor file in the [Descriptor Music Key Reference](#descriptor-music-key-reference) section below.
+Custom music is an important aspect in making new boards and backgrounds feel new. In the original game, arcade, auction, stockbroker, and venture card music tracks were global, but CSMM has now enabled these (and many other) music tracks to be set on a per-board or per-background basis. CSMM also now allows a single board to use multiple varying tracks for different switch states! Therefore, you can now set many tracks for a single board if you want to. Though this guide focuses largely on the creation of a single track, we list the various different tracks that are possible to set in your board's descriptor file in the [Descriptor Music Key Reference](#descriptor-music-key-reference) section below.
 
 > [!WARNING]
 > Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Irrespective of legality, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
@@ -149,14 +149,14 @@ So how do we test that this file sounds OK and is looping correctly on Mac and L
 
 Go to the Nikku .brstm player page (https://kenrick95.github.io/nikku/) and upload your new `.brstm` file. Does it work? Does it loop correctly?
 
-## Adding Music to your Descriptor File
-Now that you have a `.brstm` music file, it's time to add it to your board's Descriptor file. Thankfully, this is really easy! The file in the previous sections of the guide was intended to be a map theme, so the last thing we need to do before we can add it to our Descriptor file is set its volume.
+## Adding Music to your descriptor File
+Now that you have a `.brstm` music file, it's time to add it to your board's descriptor file. Thankfully, this is really easy! The file in the previous sections of the guide was intended to be a map theme, so the last thing we need to do before we can add it to our descriptor file is set its volume.
 
 ### Setting the volume
 While the `.brstm` format does support setting volume, CSMM actually takes this information from the `.brstm` filename. You may not know what volume your music should be set to at first and that's OK -- if this is the case, just use `80`. Add the volume to your filename by renaming `rigil_kent.brstm` to `rigil_kent.80.brstm`.
 
 ### Adding it to the descriptor
-Take the above filename, _minus_ the `.brstm` file extension and add it to your Descriptor like so, adding the `music` and `map` keys if they are not already present:
+Take the above filename, _minus_ the `.brstm` file extension and add it to your descriptor like so, adding the `music` and `map` keys if they are not already present:
 ```yaml
 music:
   map: rigil_kent.80
@@ -176,7 +176,7 @@ music:
 There are a plethora of different keys you can set music for, too. Please see the next section, Descriptor Music Key Reference, for more details.
 
 ## Descriptor Music Key Reference
-The keys you can specify are as follows:
+The keys you can specify in your descriptor file are as follows:
 | Key                  | Type           | What is it?       |
 |:---------------------|:---------------|:------------------|
 | download             | single or list | The music archive download link(s).                  |
