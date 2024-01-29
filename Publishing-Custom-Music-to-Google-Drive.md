@@ -14,8 +14,8 @@ We hope to automate this process to some degree in the future, but in the meanti
 > Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Even if the legal aspect of it does not apply to you, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
 
 ## Preparing your .zip Music Bundle
-* Create your custom music, if you have not done so already. If you need guidance on this, please see our guide called [Creating and Adding Custom Music to your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-and-Adding-Custom-Music-to-your-Board).
-* Gather your custom music ( `.brstm`)  files and zip them together. Name this zip file `<board_name>.music.zip`, where `<board_name>` matches the folder name containing your actual board files.
+* Create your custom music, if you have not done so already. If you need guidance on this, please see the our guide, [Creating Custom Music for your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Music-for-your-Board).
+* Gather your custom music (`.brstm`)  files and zip them together. Name this zip file `<board_name>.music.zip`, where `<board_name>` matches the folder name containing your actual board files.
 
 ## Uploading your Music to Google Drive
 * Upload the `.zip` file to Google Drive.
@@ -40,7 +40,7 @@ music:
   auction: broker.85
   stock: great_red_spot.70
 ```
-This was covered more thoroughly in the guide, [Creating and Adding Custom Music to your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-and-Adding-Custom-Music-to-your-Board). That guide also contains a full reference for Descriptor keys, which can come in very handy when trying to determine how to customize a specific aspect of your board's presentation.
+This was covered more thoroughly in the guide, [Creating Custom Music for your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Music-for-your-Board). That guide also contains a full reference for Descriptor keys, which can come in very handy when trying to determine how to customize a specific aspect of your board's presentation.
 
 ## Fin!
 Once you have reached this point, you're good to go! Try loading the bundle into CSMM and creating an image with it to see if it works.
