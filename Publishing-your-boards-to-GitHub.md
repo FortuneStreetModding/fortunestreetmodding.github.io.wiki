@@ -1,9 +1,9 @@
-### Summary
+## Summary
 Now that you've made a board that you like, you're ready to upload it for others to play! This guide explains how to do so. If your board does not use custom music, then you can skip directly to Step 2, Cleaning up your board's directory.
 
 ### Table of Contents
 * [Summary](#summary)
-* [Table of Contents](#table-of-contents)
+  * [Table of Contents](#table-of-contents)
 * [Steps](#steps)
   * [Step 1: Prepare and publish your custom music](#step-1-prepare-and-publish-your-custom-music)
   * [Step 2: Clean up your board's directory](#step-2-clean-up-your-boards-directory)
@@ -12,14 +12,14 @@ Now that you've made a board that you like, you're ready to upload it for others
 * [Conclusion](#conclusion)
 * [Next Steps](#next-steps)
 
-### Steps
-#### Step 1: Prepare and publish your custom music. 
+## Steps
+### Step 1: Prepare and publish your custom music. 
 Thankfully, this part has a full guide dedicated to it. If you haven't done so already, please follow the steps in [Preparing and Publishing Custom Music to Google Drive](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Preparing-and-Publishing-Custom-Music-to-Google-Drive).
 
-#### Step 2: Clean up your board's directory.
+### Step 2: Clean up your board's directory.
 Now that the music files are in Google Drive, you can remove those from the directory. The background is also hosted elsewhere, so you can remove those files too. When finished, you should be left with only  `.yaml`, `.frb`, `.png`, and `.webp` files.
 
-#### Step 3: Create a fork of the fortunestreetmodding.github.io repo.
+### Step 3: Create a fork of the fortunestreetmodding.github.io repo.
 * If you do not have a Github account, create one and log into it.
 * Go to the following repo (https://github.com/FortuneStreetModding/fortunestreetmodding.github.io) click the Fork button in the upper-right corner of the repository.
 
@@ -33,7 +33,7 @@ Now that the music files are in Google Drive, you can remove those from the dire
 
 ![image](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/39137ebd-b23b-409d-9e83-08d7c6391f76)
 
-#### Step 4: Create a Pull Request with your new content
+### Step 4: Create a Pull Request with your new content
 * Go to your fork of the `fortunestreetmodding.github.io` repository that you created in Step 3, and navigate to the `_maps` subdirectory.
 * Drag and drop your board's folder onto the web browser.
 * Fill out the `Add files via upload` box with `New Map: <Board Name>`.
@@ -42,10 +42,10 @@ Now that the music files are in Google Drive, you can remove those from the dire
 
 A Pull Request should now be open for your new board!
 
-### Conclusion
+## Conclusion
 Uploading your content is not that difficult, the process just takes some getting used to. If you have trouble, please feel free to reach out on the Custom Street Discord server! We're always happy to help.
 
-### Next Steps
+## Next Steps
 If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
 * **Custom Street on Discord:** https://discord.gg/DE9Hn7T
 * **Brawl Knowledge Compendium** *(for help with BrawlCrate)*: https://discord.gg/s7c8763
