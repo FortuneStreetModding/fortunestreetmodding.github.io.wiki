@@ -175,7 +175,7 @@ This command will take your input `.wav` file and export it to a `.brstm` file n
 ### Testing your .brstm file
 So how do we test that this file sounds OK and is looping correctly on Mac and Linux? It turns out, there is a web-based `.brstm` player called Nikku that can help us with this.
 
-Go to the Nikku .brstm player page (https://kenrick95.github.io/nikku/) and upload your new `.brstm` file. Does it work? Does it loop correctly?
+Go to the Nikku .brstm player page (https://kenrick95.github.io/nikku/) and upload your new `.brstm` file. How does it sound? Does it work? Does it loop correctly? Even if things are slightly off, you now have the skills necessary to go back and fix them!
 
 ## Adding Music to your Descriptor File
 Now that you have a `.brstm` music file, it's time to add it to your board's descriptor file. Thankfully, this is really easy! The file in the previous sections of the guide was intended to be a map theme, so the last thing we need to do before we can add it to our descriptor file is set its volume.
