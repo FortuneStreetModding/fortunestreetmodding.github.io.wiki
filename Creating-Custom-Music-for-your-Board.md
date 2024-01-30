@@ -124,9 +124,12 @@ When you're ready, go to **File > Export Audio**. Make sure **Format** is set to
 > [!IMPORTANT]
 > Please set your music to 32000kHz to help us keep download times short.
 
-Now, move onto the next section.
-* Windows users: [Creating the .brstm file in BrawlCrate](#creating-the-.brstm-file-in-BrawlCrate)
-* Mac and Linux users: [Creating the .brstm file in OpenRevolution](#creating-the-.brstm-file-in-OpenRevolution)
+Now, move onto the next section for your platform.
+#### Windows
+* [Conversion to .brstm file in BrawlCrate](#conversion-to-.brstm-file-in-BrawlCrate)
+
+#### Mac and Linux
+* [Conversion to .brstm file in OpenRevolution](#conversion-to-.brstm-file-in-OpenRevolution)
 
 ## Conversion to .brstm with BrawlCrate
 ### Creating the .brstm file
