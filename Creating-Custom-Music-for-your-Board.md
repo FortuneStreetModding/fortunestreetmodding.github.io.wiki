@@ -135,11 +135,9 @@ On this screen, our objective will be to configure a seamless loop that will pla
 
 ![image](https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image085.png)
 
-Thankfully, we've done this part in Audacity already. You should have a single value -- place that in the Loop Start box. Set Loop End to the very end of the song. 
+Thankfully, we've done this part in Audacity already. You should have a single value -- place that in the Loop Start box. Set Loop End to the very end of the song. If you are following this guide verbatim, the loop value of sample `479` will provide the seamless loop that we are looking for.
 
-If you are using the song that was used in the previous section, loop value of sample `479` will provide the seamless loop that we are looking for.
-
-Check the Loop box in the lower-left corner, then move the playback marker somewhere between the start and end values. Click Play, and you can test the loop for yourself. Click **Okay** when you are satisfied with the result!
+Check the **Loop** box in the lower-left corner, then move the playback marker somewhere between the start and end values. Click **Play**, and you can test the loop for yourself. Click **Okay** when you are satisfied with the result!
 
 > [!IMPORTANT]
 > The screenshot above shows a frequency of 48000kHz, but please do not do this -- please set your music to 32000kHz to help us keep download times short.
@@ -147,7 +145,7 @@ Check the Loop box in the lower-left corner, then move the playback marker somew
 ## Conversion to .brstm with OpenRevolution
 ### Building OpenRevolution
 This is honestly easier than it sounds, but you will need to get your hands dirty with the Terminal. To set up OpenRevolution:
-* Open the Terminal of your choice. On Mac, you can simply press Cmd + Space and type Terminal, then press enter.
+* Open the Terminal of your choice. On Mac, you can simply press ⌘ + Space and type Terminal, then press enter.
 * Clone the OpenRevolution GitHub repository by pasting in `git clone git@github.com:ic-scm/openrevolution.git`  and pressing enter.
 * Type `cd openrevolution` to enter the repository.
 * Type `./build.sh` to build OpenRevolution.
