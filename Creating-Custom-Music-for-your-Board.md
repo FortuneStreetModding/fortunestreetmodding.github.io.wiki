@@ -126,10 +126,10 @@ When you're ready, go to **File > Export Audio**. Make sure **Format** is set to
 
 Now, move onto the next section for your platform.
 #### Windows
-* [Conversion to .brstm file in BrawlCrate](#conversion-to-.brstm-file-in-BrawlCrate)
+* [Conversion to .brstm with BrawlCrate](#conversion-to-brstm-with-BrawlCrate)
 
 #### Mac and Linux
-* [Conversion to .brstm file in OpenRevolution](#conversion-to-.brstm-file-in-OpenRevolution)
+* [Conversion to .brstm with OpenRevolution](#conversion-to-brstm-with-OpenRevolution)
 
 ## Conversion to .brstm with BrawlCrate
 ### Creating the .brstm file
