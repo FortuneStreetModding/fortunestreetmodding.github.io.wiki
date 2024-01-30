@@ -2,10 +2,13 @@
 * [Table of Contents](#table-of-contents)
 * [Prerequisites](#prerequisites)
 * [Getting Started](#getting-started)
-* [Importing a Track to Audacity](#importing-a-track-to-audacity)
-  * [Normalizing volume levels](#normalizing-volume-levels)
-  * [Removing the silence at the start of the file](#removing-the-silence-at-the-start-of-the-file)
-  * [Finding the loop points](#finding-the-loop-points)
+* [Working with Music in Audacity](#working-with-music-in-audacity)
+  * [Conceptualizing the workflow](#conceptualizing-the-workflow)
+  * [Importing a track](#importing-a-track)
+  * [Normalizing volume levels](#conceptualizing-the-workflow)
+  * [Trimming the song](#conceptualizing-the-workflow)
+  * [Finding the end of the loop](#finding-the-end-of-the-loop)
+  * [Finding the start of the loop](#finding-the-start-of-the-loop)
   * [Exporting to .wav format](#exporting-to-wav-format)
 * [Conversion to .brstm with BrawlCrate](#conversion-to-brstm-with-brawlcrate)
   * [Creating the .brstm file](#creating-the-brstm-file)
@@ -37,52 +40,78 @@ Custom music is an important aspect in making new boards and backgrounds feel ne
 > [!WARNING]
 > Please be mindful of music copyright when creating music for your board. Distributing licensed music is a no-no, so please refrain from doing so. Irrespective of legality, people who want to stream to platforms like Twitch will not appreciate having sections of their VODs muted because you used a copyrighted song. So please keep this in mind when configuring music for your board.
 
-## Importing a Track to Audacity
+## Working with Music in Audacity
+The steps to import, convert, trim, and implement music into your board bundle are listed in this guide, but we begin by conceptualizing the workflow. This is the 40,000ft overview that familiarizes you with how it works more generally. Many people find that this helps them understand more easily, but if you just want to get to the technical stuff, you're welcome to skip straight to the next section, Importing a Track to Audacity.
+
+### Conceptualizing the workflow
+We are going to perform the following steps in this section:
+
+| Task                             | Purpose                                                                                         |
+|:---------------------------------|:------------------------------------------------------------------------------------------------|
+| Import a track to Audacity       | The start of the workflow.                                                                      |
+| Normalize the track's volume     | Ensure volume levels do not differ dramatically between songs.                                  |
+| Trim the song                    | We're only going to loop a small portion, so it is helpful to begin by narrowing our scope.     |
+| Find the sample at the end of the loop | This way, the end of the loop is always the end of the file. Efficiency at its finest.    |
+| Delete everything after Loop End | When the loop ends, it restarts. So there is no reason to have any music data after this point. |
+| Find the sample at the start of the loop | By having the start of the loop be further into the song, you can have an intro that plays only once.|
+
+To be clear -- we will be cutting out everything after the loop, so the only "loop point" we will have will be the start of the loop. This is partially why I wanted to conceptualize it here -- some programs, including BrawlCrate, allow you to pass in a Loop End sample number. If you have traditionally thought about your editing that way, then this will be a little bit of a shift for you conceptually. But it will not result in a large shift in your workflow overall.
+
+> [!NOTE]
+> When a program allows you to pass in a Loop End sample number, it's doing what we're doing here behind the scenes -- taking that sample number and deleting everything after it.
+
+### Importing a track
 Let's finally get to creating a track! For this guide, I'll use a personal favorite of mine. If you want to follow this guide in a 1:1 fashion, grab Rigil Kent System from the [Star Cruiser for Sharp X68000 soundtrack](https://downloads.khinsider.com/game-soundtracks/album/star-cruiser-x68000) over at KHInsider. Otherwise, you are welcome to use whatever music you would like, being sure to follow this guide only generally as specifics pertaining to the song will not apply to you.
+
+> [!TIP]
+> Notice how the counters at the bottom of your Audacity window have arrows next to them. These arrows allow you to change how they display time. This means you can change them all to samples if you'd like to work natively in the unit of measurement that BrawlCrate and OpenRevolution do.
 
 ### Normalizing volume levels
 Save the above file somewhere (`.flac` and `.mp3` files both work), then **open it in Audacity**. Press **Ctrl + A** to select the entirety of the waveform, then go to **Effect > Normalize** and set **Normalize peak amplitude to 0.0 dB**, then click **OK**.
 ![Screenshot of the Normalize panel](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/b6cf5371-44a2-4345-8eeb-6f1172a75c7f)
 
-### Removing the silence at the start of the file
-This track, like most, has a negligible silence to start it, which will result in a gap if we try to use the beginning of the track as a loop point. This step will not apply when the loop start is further along in the song, after some intro or something. But in this case, we want to remove this gap. To do so, move and zoom as necessary to the very beginning of the track, and select the bit before the waveform begins. Press **DELETE** on your keyboard to remove it. The following image shows what this looks like when it's selected.
+### Trimming the song
+Now that the track is imported, we're ready to start trimming our song. Select All with **Ctrl + A**, and click Play. Listen to the first two minutes of the track and think about how this would sound looped. For a small challenge, see if you can pinpoint the approximate time when this song repeats before reading to the next section! You probably can. I give you the answer in just a second, but being able to do this is the first step.
 
 > [!TIP]
 > Keyboard and mouse users can zoom by holding Ctrl and using the scroll wheel to zoom in and out.
 >
-> Mac OS trackpad users can use gestures in Audacity, and pinch-and-zoom will zoom in and out. Two finger swiping can navigate the track by time, but be sure the mouse is hovered over the track and not one of the toolbars, otherwise your gestures may apply to it instead.
+> Mac OS trackpad users can use gestures in Audacity, and pinch-and-zoom will zoom in and out. Two-finger swiping can navigate the track by time, but be sure the mouse is hovered over the track and not one of the toolbars, otherwise your gestures may apply to it instead.
 
-![image](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/c64d3cc5-f79d-4a90-8ce3-57cf0265a994)
-
-### Finding the loop points
-> [!NOTE]
-> Windows users have the luxury of using BrawlCrate for this, which makes life a little easier in a number of ways. If you are a Windows user and wish to use BrawlCrate for this part, you should skip to the [Exporting to .wav format](#exporting-to-wav-format) section of this guide. For everyone else, read on.
-
-Now that the track is imported, we're ready to start searching for the loop. Select All with **Ctrl + A**, and click play. Listen to the first two minutes of the track and think about how this would sound looped. For a small challenge, see if you can pinpoint the approximate loop point of this track before reading to the next section! You probably can. I give you the answer in just a second, but being able to do this is the first step.
-
-The loop point is right around 1:49. But, in order to make our music loop nicely, we need to be a little more specific with that. Zoom back out, and click a second or two after 1:49, then press **Shift + J** to select the area from the start of the track to your cursor. Now, press the following shortcuts in order:
+The song repeats right around 1:49. But, in order to make our music loop nicely, we need to be a little more specific with that. Zoom back out, and click a second or two after 1:49, then press **Shift + J** to select the area from the start of the track to your cursor. Now, press the following shortcuts in order:
 * Ctrl + X (Cut)
 * Ctrl + A (Select All)
 * Ctrl + V (Paste)
 
+![image](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/5c518e5b-d4a3-4103-842f-7a353772dfa9)
 This should more-or-less crop the song to the relevant portion so we can get more specific with our loop.
 
-![image](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/5c518e5b-d4a3-4103-842f-7a353772dfa9)
-
+### Finding the end of the loop
 Zoom in toward the end of the song, and try to find the exact sample where the song loops. This song makes it pretty obvious, but if you need the answer, it you can see around where it is in the following screenshot:
 
-![image](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/da40f630-aca5-4b8e-9f23-9569665a0607)
+![image](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/dff0cc6a-1738-4e64-a3ad-c0776809b22f)
 
 Once you are satisfied that you've found it, press **Shift + K** to select the region between your cursor and the end of the track, and press **DELETE** on your keyboard to get rid of it.
 
-Now, you can hear your loop by playing in Looping mode with **Shift + Z**. If you need to make changes, you can press **Ctrl + Z** to Undo.
-> [!TIP]
-> Notice how the counters at the bottom of the last screenshot are in samples, while in previous screenshots it showed in minutes and seconds. The arrow to the right of these counters allow you to change how they display time. This means you can change them all to samples if you'd like to work natively in the unit of measurement that BrawlCrate and OpenRevolution do.
+### Finding the start of the loop
+Now, zoom in and scroll toward the beginning of the song. This song doesn't have an intro, so we just want to get the sample where the music actually begins. If your song has an intro, you would do more-or-less the same thing you did in the last section here, but you find the start of the loop instead. Only this time, we're not deleting anything.
 
 > [!TIP]
-> You can also work entirely non-destructively by simply noting the sample counts for Loop Begin and Loop End and passing those values along with your .wav file to one of those applications to let them handle looping.
+> You can actually speed up the process of navigating to the start or end of the track by pressing the HOME or END keys to snap to the front or the end of the song.
+>
+> Since Macs do not ship with full-sized keyboards, Mac OS users can use the following shortcuts:
+> |shortcut|command|
+> |--------|-------|
+> | ⌘ + ←  | HOME  |
+> | ⌘ + →  | END   |
+>
+> Fn can be used instead of ⌘, if you prefer it. And these are actually global bindings for Macs. Any application that needs these buttons on Mac OS will use these bindings. The more you know!
 
-If the loop works properly, then you're ready to export your file!
+When you have found the sample you're looking for, take note of its sample number, and copy or type it in somewhere. We will need it in the next section when we load the song into BrawlCrate or OpenRevolution. If you are following this guide verbatim and need help with this part, you can find the answer in the following screenshot:
+
+![image](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/30990792-fcc7-49f4-903d-62a135e1f805)
+
+Once your sample number has been stored somewhere, press **Shift + K** to select everything between the cursor and the end of the song. With this selected, you can hear your loop by playing in Looping mode with **Shift + Space**.
 
 ### Exporting to .wav format
 When you're ready, go to **File > Export Audio**. Make sure **Format** is set to **WAV (Microsoft)**, and set **Sample Rate** to **32000kHz**. If you are following this guide verbatim, save the file somewhere with the filename `rigil_kent.wav`. Otherwise, name the file however you please and **click OK** on the metadata screen -- metadata does not matter for our purposes.
@@ -100,18 +129,20 @@ Create a new .brstm file by going to **File > New > BRSTM Audio Stream**.
 
 ![image](https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image084.png)
 
-This option will open an **Open File dialog**. Find and open the **.WAV file** you just exported. 
+This option will open an **Open File dialog**. Find and open the **.WAV file** you just exported.
 #### Setting the loop keyframes
 On this screen, our objective will be to configure a seamless loop that will play forever without being obvious to the player that it is looping. This is simple enough: try to set the start and end keyframes to the same beat on either side. Once they are lined up well enough, the loop will be ready to save and load into Fortune Street. The below is an overview of the BrawlCrate music window:
 
 ![image](https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image085.png)
 
-For this song, the values of **0 for Start** and **4771943 for End** will provide the seamless loop that we are looking for. If you check the Loop box in the lower-left corner, then move the playback marker somewhere between the start and end values, you can test the loop for yourself. Click **Okay** when you are satisfied with the result. 
+Thankfully, we've done this part in Audacity already. You should have a single value -- place that in the Loop Start box. Set Loop End to the very end of the song. 
+
+If you are using the song that was used in the previous section, loop value of sample `479` will provide the seamless loop that we are looking for.
+
+Check the Loop box in the lower-left corner, then move the playback marker somewhere between the start and end values. Click Play, and you can test the loop for yourself. Click **Okay** when you are satisfied with the result!
 
 > [!IMPORTANT]
 > The screenshot above shows a frequency of 48000kHz, but please do not do this -- please set your music to 32000kHz to help us keep download times short.
-
-Test your new file in the main window to see how you did. 
 
 ## Conversion to .brstm with OpenRevolution
 ### Building OpenRevolution
@@ -131,19 +162,17 @@ With your terminal in the same path as the previous step, perform the following 
 * Drag the .wav file you exported into the Terminal
 * Type a space, followed by `-o` followed by another space.
 * Drag the exported `.wav` file into the Terminal again, but this time change the extension on it to `.brstm`.
-* Finally, type another space, followed by the looping flag `-l`, followed by one more space, then the number `0`.
+* Type another space, followed by the looping flag `-l`, followed by one more space. 
+* Finally, type loop point sample number you stored back in [Finding the sample at the start of the loop](#finding-the-sample-at-the-start-of-the-loop). If you are using the same file as in the example, this value will be `479`.
 
 In all, your command should look something like this:
 
-`./brstm_converter /Users/username/Desktop/rigil_kent.wav -o /Users/username/Desktop/rigil_kent.brstm -l 0`
+`./brstm_converter /path/to/file/rigil_kent.wav -o /path/to/file/rigil_kent.brstm -l 479`
 
-This command will take your input `.wav` file and export it to a `.brstm` file next to where your `.wav` file is saved. 
+This command will take your input `.wav` file and export it to a `.brstm` file next to where your `.wav` file is saved.
 
 > [!NOTE]
-> The above command specifies the loop flag `-l 0`. If your music is a track that is not intended to loop (such as a Take-A-Break theme), be sure to omit this.
-
-> [!TIP]
-> We specify the loop point as 0 because we've already clipped this file to its desired loop. If you did not do this, though, then this number should represent the sample on which you want to loop.
+> The above command specifies the loop flag `-l 479`. If your music is a track that is not intended to loop (such as a Take-A-Break theme), be sure to omit this.
 
 ### Testing your .brstm file
 So how do we test that this file sounds OK and is looping correctly on Mac and Linux? It turns out, there is a web-based `.brstm` player called Nikku that can help us with this.
@@ -211,7 +240,7 @@ Keys marked as type `single` can only ever accept a single value, whereas keys t
 
 ```yaml
 music:
-  download: 
+  download:
     - https://nikkums.io/cswt/BGM/WiiU.music.zip
     - https://drive.google.com/u/0/uc?id=1k1fRXR2gTyD35G93W3bANxKB4UTQv__6&export=download&confirm=1
 ```
