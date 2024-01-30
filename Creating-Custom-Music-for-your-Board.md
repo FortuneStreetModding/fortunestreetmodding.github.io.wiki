@@ -28,7 +28,7 @@ This guide uses Audacity, which can be downloaded for all platforms at https://w
 However, we split by Operating System at the `.brstm` level. This is because Windows users can use a nice GUI method, whereas Mac and Linux users have to get their hands dirty with the command-line. This guide covers both scenarios, so grab whichever file is relevant to your setup.
 
 * BrawlCrate (Windows): https://github.com/soopercool101/BrawlCrate/releases
-* OpenRevolution (Mac and Linux) https://github.com/ic-scm/openrevolution
+* OpenRevolution (Mac and Linux): https://github.com/ic-scm/openrevolution
   * OpenRevolution must be built from source, and this process is covered in the [Building OpenRevolution](#building-openrevolution) section.
 
 > [!NOTE]
