@@ -27,12 +27,15 @@
 This guide uses Audacity, which can be downloaded for all platforms at https://www.audacityteam.org/download
 However, we split by Operating System at the `.brstm` level. This is because Windows users can use a nice GUI method, whereas Mac and Linux users have to get their hands dirty with the command-line. This guide covers both scenarios, so grab whichever file is relevant to your setup.
 
-* BrawlCrate (Windows): https://github.com/soopercool101/BrawlCrate/releases
-* OpenRevolution (Mac and Linux): https://github.com/ic-scm/openrevolution
-  * OpenRevolution must be built from source, and this process is covered in the [Building OpenRevolution](#building-openrevolution) section.
+#### Windows
+* BrawlCrate: https://github.com/soopercool101/BrawlCrate/releases
+
+#### Mac and Linux
+* OpenRevolution: https://github.com/ic-scm/openrevolution
+
 
 > [!NOTE]
-> The OpenRevolution team has stated that they plan to one day have a GUI frontend, so this guide may eventually be able to be re-written to use it on all platforms.
+> OpenRevolution must be built from source, and this process is covered in the [Building OpenRevolution](#building-openrevolution) section. The OpenRevolution team has stated that they plan to one day have a GUI frontend, so this guide may eventually be able to be re-written to use it on all platforms.
 
 ## Getting Started
 Custom music is an important aspect in making new boards and backgrounds feel new. In the original game, arcade, auction, stockbroker, and venture card music tracks were global, but CSMM has now enabled these (and many other) music tracks to be set on a per-board or per-background basis. CSMM also now allows a single board to use multiple varying tracks for different switch states! Therefore, you can now set many tracks for a single board if you want to. Though this guide focuses largely on the creation of a single track, we list the various different tracks that are possible to set in your board's descriptor file in the [Descriptor Music Key Reference](#descriptor-music-key-reference) section below.
