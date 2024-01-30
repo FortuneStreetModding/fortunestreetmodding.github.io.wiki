@@ -132,7 +132,7 @@ Create a new .brstm file by going to **File > New > BRSTM Audio Stream**.
 ![image](https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image084.png)
 
 This option will open an **Open File dialog**. Find and open the **.WAV file** you just exported.
-#### Setting the loop keyframes
+### Setting the loop keyframes
 On this screen, our objective will be to configure a seamless loop that will play forever without being obvious to the player that it is looping. This is simple enough: try to set the start and end keyframes to the same beat on either side. Once they are lined up well enough, the loop will be ready to save and load into Fortune Street. The below is an overview of the BrawlCrate music window:
 
 ![image](https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image085.png)
