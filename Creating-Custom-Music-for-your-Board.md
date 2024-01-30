@@ -63,11 +63,13 @@ To be clear -- we will be cutting out everything after the loop, so the only "lo
 ### Importing a track
 Let's finally get to creating a track! For this guide, I'll use a personal favorite of mine. If you want to follow this guide in a 1:1 fashion, grab Rigil Kent System from the [Star Cruiser for Sharp X68000 soundtrack](https://downloads.khinsider.com/game-soundtracks/album/star-cruiser-x68000) over at KHInsider. Otherwise, you are welcome to use whatever music you would like, being sure to follow this guide only generally as specifics pertaining to the song will not apply to you.
 
+Save the song somewhere (`.flac` and `.mp3` files are both fine), then **open it in Audacity**. If you're trying to open it from within Audacity, you'll need to go to **File > Import > Audio**.
+
 > [!TIP]
 > Notice how the counters at the bottom of your Audacity window have arrows next to them. These arrows allow you to change how they display time. This means you can change them all to samples if you'd like to work natively in the unit of measurement that BrawlCrate and OpenRevolution do.
 
 ### Normalizing volume levels
-Save the above file somewhere (`.flac` and `.mp3` files both work), then **open it in Audacity**. Press **Ctrl + A** to select the entirety of the waveform, then go to **Effect > Normalize** and set **Normalize peak amplitude to 0.0 dB**, then click **OK**.
+Press **Ctrl + A** to select the entirety of the waveform, then go to **Effect > Normalize** and set **Normalize peak amplitude to 0.0 dB**, then click **OK**.
 ![Screenshot of the Normalize panel](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/b6cf5371-44a2-4345-8eeb-6f1172a75c7f)
 
 ### Trimming the song
@@ -107,7 +109,7 @@ Now, zoom in and scroll toward the beginning of the song. This song doesn't have
 >
 > Fn can be used instead of ⌘, if you prefer it. These are actually global bindings for Macs; any application that needs these buttons on Mac OS will use these bindings! The more you know!
 
-When you have found the sample you're looking for, take note of its sample number, and copy or type it in somewhere. We will need it in the next section when we load the song into BrawlCrate or OpenRevolution. If you are following this guide verbatim and need help with this part, you can find the answer in the following screenshot:
+When you have found the sample you're looking for, take note of its sample number, and copy or type it somewhere. We will need it in the next section when we load the song into BrawlCrate or OpenRevolution. If you are following this guide verbatim and need help with this part, the answer is `479` as shown in the following screenshot:
 
 ![image](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/30990792-fcc7-49f4-903d-62a135e1f805)
 
