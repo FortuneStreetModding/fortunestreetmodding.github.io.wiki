@@ -71,7 +71,7 @@ Save the above file somewhere (`.flac` and `.mp3` files both work), then **open 
 ![Screenshot of the Normalize panel](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/assets/26412802/b6cf5371-44a2-4345-8eeb-6f1172a75c7f)
 
 ### Trimming the song
-Now that the track is imported, we're ready to start trimming our song. Select All with **Ctrl + A**, and click Play. Listen to the first two minutes of the track and think about how this would sound looped. For a small challenge, see if you can pinpoint the approximate time when this song repeats before reading to the next section! You probably can. I give you the answer in just a second, but being able to do this is the first step.
+Now that the track is imported, we're ready to start trimming our song. Select All with **Ctrl + A**, and click **Play**. Listen to the first two minutes of the track and think about how this would sound looped. For a small challenge, see if you can pinpoint the approximate time when this song repeats before reading to the next section! You probably can. I give you the answer in just a second, but being able to do this is the first step.
 
 > [!TIP]
 > Keyboard and mouse users can zoom by holding Ctrl and using the scroll wheel to zoom in and out.
@@ -105,7 +105,7 @@ Now, zoom in and scroll toward the beginning of the song. This song doesn't have
 > | ⌘ + ←  | HOME  |
 > | ⌘ + →  | END   |
 >
-> Fn can be used instead of ⌘, if you prefer it. And these are actually global bindings for Macs. Any application that needs these buttons on Mac OS will use these bindings. The more you know!
+> Fn can be used instead of ⌘, if you prefer it. These are actually global bindings for Macs; any application that needs these buttons on Mac OS will use these bindings! The more you know!
 
 When you have found the sample you're looking for, take note of its sample number, and copy or type it in somewhere. We will need it in the next section when we load the song into BrawlCrate or OpenRevolution. If you are following this guide verbatim and need help with this part, you can find the answer in the following screenshot:
 
