@@ -148,10 +148,10 @@ On this screen, our objective will be to configure a seamless loop that will pla
 
 Thankfully, we've done this part in Audacity already. You should have a single value -- place that in the Loop Start box. Set Loop End to the very end of the song. If you are following this guide verbatim, the loop value of sample `479` will provide the seamless loop that we are looking for.
 
-Check the **Loop** box in the lower-left corner, then move the playback marker somewhere between the start and end values. Click **Play**, and you can test the loop for yourself. Click **Okay** when you are satisfied with the result!
+Check the **Loop** box in the lower-left corner for looping BGM, or leave it off for non-looping BGM, then move the playback marker somewhere between the start and end values. Click **Play**, and you can test the loop for yourself. If you are satisfied with the result, click **Okay**!
 
-> [!IMPORTANT]
-> The screenshot above shows a frequency of 48000kHz, but please do not do this -- please set your music to 32000kHz to help us keep download times short.
+> [!NOTE]
+> Please note whether the track you're putting into the game is looping or non-looping. Looping music includes the main board theme, the stocks theme, the auction theme, etc. Non-looping music includes the promotion theme, the Slurpodrome End theme, the Buyout theme, etc. If you're unsure, just think about whether or not that type of music usually loops in game or not!
 
 ## Conversion to .brstm with OpenRevolution
 ### Building OpenRevolution
