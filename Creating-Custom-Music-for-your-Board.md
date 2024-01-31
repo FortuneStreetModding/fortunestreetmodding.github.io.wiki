@@ -19,6 +19,7 @@
   * [Testing your .brstm file](#testing-your-brstm-file)
 * [Adding Music to your Descriptor File](#adding-music-to-your-descriptor-file)
   * [Adjusting the volume](#adjusting-the-volume)
+  * [Adding it to the descriptor](#adding-it-to-the-descriptor)
   * [Separate themes for each switch state](#separate-themes-for-each-switch-state)
 * [Descriptor Music Key Reference](#descriptor-music-key-reference)
 * [Next Steps](#next-steps)
