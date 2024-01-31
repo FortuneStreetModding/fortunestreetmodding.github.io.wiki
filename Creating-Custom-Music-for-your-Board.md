@@ -144,7 +144,7 @@ This option will open an **Open File dialog**. Find and open the **.WAV file** y
 ### Setting the loop keyframes
 On this screen, our objective will be to configure a seamless loop that will play forever without being obvious to the player that it is looping. This is simple enough: try to set the start and end keyframes to the same beat on either side. Once they are lined up well enough, the loop will be ready to save and load into Fortune Street. The below is an overview of the BrawlCrate music window:
 
-![image](https://raw.githubusercontent.com/wiki/FortuneStreetModding/FortuneAvenue/images/envguide/image085.png)
+![image](https://raw.githubusercontent.com/FortuneStreetModding/fortunestreetmodding.github.io/main/images/BrawlCrateGuide.png)
 
 Thankfully, we've done this part in Audacity already. You should have a single value -- place that in the Loop Start box. Set Loop End to the very end of the song. If you are following this guide verbatim, the loop value of sample `479` will provide the seamless loop that we are looking for.
 
