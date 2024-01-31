@@ -191,8 +191,8 @@ Go to the Nikku .brstm player page (https://kenrick95.github.io/nikku/) and uplo
 ## Adding Music to your Descriptor File
 Now that you have a `.brstm` music file, it's time to add it to your board's descriptor file. Thankfully, this is really easy! The file in the previous sections of the guide was intended to be a map theme, so the last thing we need to do before we can add it to our descriptor file is set its volume.
 
-### Setting the volume
-While the `.brstm` format does support setting volume, CSMM actually takes this information from the `.brstm` filename. You may not know what volume your music should be set to at first and that's OK -- if this is the case, just use `80`. Add the volume to your filename by renaming `rigil_kent.brstm` to `rigil_kent.80.brstm`.
+### Adjusting the volume
+While the `.brstm` format does support setting volume, CSMM actually takes this information from the `.brstm` filename. By default, CSMM will assume a BRSTM music file is at "50" volume. To adjust this, append the number you want to the end of the brstm file name. For example, rigil_kent.brstm.25 will have a volume that's half the default amount, while rigil_kent.brstm.100 will have a volume that's double the default amount. If you're unsure, feel free to leave the file name unchanged, and you can come back and adjust this later after you've tested how it sounds in-game.
 
 ### Adding it to the descriptor
 Take the above filename, _minus_ the `.brstm` file extension and add it to your descriptor like so, adding the `music` and `map` keys if they are not already present:
