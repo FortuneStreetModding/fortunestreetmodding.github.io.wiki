@@ -124,6 +124,9 @@ When you're ready, go to **File > Export Audio**. Make sure **Format** is set to
 > [!IMPORTANT]
 > Please set your music to 32000kHz to help us keep download times short.
 
+> [!NOTE]
+> If your music is less than 32000kHz in bitrate, that's fine too, but keep in mind that the quality of the audio may be below average.
+
 Now, move onto the next section for your platform.
 #### Windows
 * [Conversion to .brstm with BrawlCrate](#conversion-to-brstm-with-BrawlCrate)
