@@ -49,4 +49,3 @@ Once you have reached this point, you're good to go! Try loading the bundle into
 If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
 * **Custom Street on Discord:** https://discord.gg/DE9Hn7T
 * **For the latest Fortune Street modding tools:** https://github.com/FortuneStreetModding
-* **Additional Fortune Street discussion:** https://gamefaqs.gamespot.com/boards/632973-fortune-street
