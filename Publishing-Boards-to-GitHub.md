@@ -50,4 +50,3 @@ If you need help with anything, feel free to reach out! The best place to reach 
 * **Custom Street on Discord:** https://discord.gg/DE9Hn7T
 * **Brawl Knowledge Compendium** *(for help with BrawlCrate)*: https://discord.gg/s7c8763
 * **For the latest Fortune Street modding tools:** https://github.com/FortuneStreetModding
-* **Additional Fortune Street discussion:** https://gamefaqs.gamespot.com/boards/632973-fortune-street
