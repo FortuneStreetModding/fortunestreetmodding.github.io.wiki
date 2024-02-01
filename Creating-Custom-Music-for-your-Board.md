@@ -1,5 +1,4 @@
 ### Table of Contents
-* [Table of Contents](#table-of-contents)
 * [Prerequisites](#prerequisites)
 * [Getting Started](#getting-started)
 * [Working with Music in Audacity](#working-with-music-in-audacity)
