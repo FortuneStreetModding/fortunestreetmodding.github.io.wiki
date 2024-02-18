@@ -8,7 +8,7 @@
   * [Trimming the song](#trimming-the-song)
   * [Finding the end of the loop](#finding-the-end-of-the-loop)
   * [Finding the start of the loop](#finding-the-start-of-the-loop)
-  * [Setting sample rate to 32000kHz](#setting-sample-rate-to-32000khz)
+  * [Setting sample rate to 32000Hz](#setting-sample-rate-to-32000hz)
   * [Exporting to .wav format](#exporting-to-wav-format)
 * [Conversion to .brstm with BrawlCrate](#conversion-to-brstm-with-brawlcrate)
   * [Creating the .brstm file](#creating-the-brstm-file)
@@ -119,7 +119,7 @@ When you have found the sample you're looking for, take note of its sample numbe
 
 Once your sample number has been stored somewhere, press **Shift + K** to select everything between the cursor and the end of the song. With this selected, you can hear your loop by playing in Looping mode with **Shift + Space**.
 
-### Setting sample rate to 32000kHz
+### Setting sample rate to 32000Hz
 Depending on your version of Audacity and your operating system, the Project Sample Rate can be found in different places.
 
 One possibility that is most likely if you are using a newer version of Audacity is that it could be under the Audio Setup -> Audio Settings menu as shown here:
@@ -131,13 +131,13 @@ Another possibility that is more likely if you're using an older version or are 
 If it doesn't seem to be in either of the above places, it could still yet be found on the File > Export > WAV panel. If it's none of these places, please take a screenshot and post it in the Custom Street Discord so we can add it to this guide.
 
 ### Exporting to .wav format
-When you're ready, go to **File > Export Audio**. Make sure **Format** is set to **WAV (Microsoft)**, and set **Sample Rate** to **32000kHz**. If you are following this guide verbatim, save the file somewhere with the filename `rigil_kent.wav`. Otherwise, name the file however you please and **click OK** on the metadata screen -- metadata does not matter for our purposes.
+When you're ready, go to **File > Export Audio**. Make sure **Format** is set to **WAV (Microsoft)**, and set **Sample Rate** to **32000Hz**. If you are following this guide verbatim, save the file somewhere with the filename `rigil_kent.wav`. Otherwise, name the file however you please and **click OK** on the metadata screen -- metadata does not matter for our purposes.
 
 > [!IMPORTANT]
-> Please set your music to a maximum sample rate of 32000kHz to help us keep download times short. The Wii _does_ support higher sample rates, but we find that the quality delta is not great enough for most players to notice, and the enhancement is certainly not worth the increase in file size.
+> Please set your music to a maximum sample rate of 32000Hz to help us keep download times short. The Wii _does_ support higher sample rates, but we find that the quality delta is not great enough for most players to notice, and the enhancement is certainly not worth the increase in file size.
 
 > [!NOTE]
-> Lower sample rates are fine, but using a sample rate lower than 32000kHz may degrade audio quality.
+> Lower sample rates are fine, but using a sample rate lower than 32000Hz may degrade audio quality.
 
 Now, move onto the next section for your platform.
 #### Windows
