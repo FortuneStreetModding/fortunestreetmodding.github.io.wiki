@@ -19,6 +19,9 @@ If your board does not use custom music, then you can skip directly to Step 2.
 ### Step 2: Clean up your board's directory.
 Now that the music files are in Google Drive, you can remove those from the directory. The background is also hosted elsewhere, so you can remove those files too. When finished, you should be left with only  `.yaml`, `.frb`, `.png`, and `.webp` files.
 
+> [!NOTE]
+> If you've got the files from a background present as well, or if you are making a background to go along with your board, you might have another `.webp` file that is a thumbnail for the background, and/or `.png` files that have filenames containing `ui_turnlot` in them. These files should be discarded -- we only want to keep `.webp` files that screenshots of your `.frb` files, and a `.png` file that is the icon of your board.
+
 ### Step 3: Create a fork of the fortunestreetmodding.github.io repo.
 * If you do not have a Github account, create one and log into it.
 * Go to the following repo (https://github.com/FortuneStreetModding/fortunestreetmodding.github.io) click the Fork button in the upper-right corner of the repository.
