@@ -410,12 +410,28 @@ This concludes the basic walkthrough of taking a 3D model and importing it as an
 </p>
 
 ## Uploading to the Custom Street repository
-If you'd like to have your board or environment uploaded to the repo, you'll need to do a little extra work on top of the normal upload process. First you'll need to create a zip with all the files for the environment: the .scene, the .cmpres, the three ui_menu images and a map icon and optionally music you'd like associated with your board. Start by uploading this to Google Drive. Then create a fork of the fortunestreetmodding.github.io repo on Github. In your fork, you must edit _data/background.yml to include the details of your environment at the bottom. Follow the format of the other backgrounds for guidance. Make sure to include the Google Drive link here too. Then you need to navigate to the _backgrounds folder and add a new .webp image of your environment for use on the Backgrounds webpage. Then you just need to create a pull request to the main repo requesting that your background be added to the repo, and our reviewers will look over the submission and let you know if there's any adjustments that need to be made. Once that's done, you can upload your board to the repo, referring to the uploaded background by its name in your yaml file.
+If you'd like to have your board or environment uploaded to the repo, you'll need to do a little extra work on top of the normal upload process.
+
+First you'll need to create a zip with all the files for the environment:
+
+* the .scene file
+* the .cmpres file
+* the three `ui_menu` images
+* a map icon
+* (Optionally) music you'd like associated with your board
+
+Start by uploading this .zip file to Google Drive. Then, create a fork of the [fortunestreetmodding.github.io](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io) repo on Github. In your fork, you must edit `_data/background.yml` to include the details of your environment at the bottom. Follow the format of the other backgrounds for guidance. Make sure to include the Google Drive link here too.
+
+Now, navigate to the `_backgrounds` folder and add a new `.webp` image of your environment for use on the Backgrounds webpage.
+
+Finally, create a pull request to the main repo requesting that your background be added to the repo, and our reviewers will look over the submission and let you know if there are any adjustments that need to be made.
+
+Once that's done, your board will be uploaded to the repo, and board creators can then use the uploaded background by referring to its name in their `.yaml` files.
 
 ## Next Steps
-If you would like to add custom music to your new environment, continue forward with our guide, [Creating Custom Looping Music with Audacity and BrawlCrate](Creating-Custom-Looping-Music-with-Audacity-and-BrawlCrate)!
+If you would like to add custom music to your new environment, continue forward with our guide, [Creating Custom Music for your Board](Creating-Custom-Music-for-your-Board)!
 
-If you need help with anything, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
+If you need help with anything else, feel free to reach out! The best place to reach out is on Discord: there are several active communities that can help with the various aspects of mod-making.
 
 **Custom Street on Discord:**\
 <https://discord.gg/DE9Hn7T>
