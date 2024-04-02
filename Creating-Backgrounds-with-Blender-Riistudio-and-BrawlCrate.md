@@ -97,7 +97,7 @@ Next, hover to **File \> Import**. There will be a list of model types you can i
 Select the one that applies to the model you've downloaded, and import it.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-01.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-01.png"><br>
 <sub><i>World of Nothingness.</i></sub>
 </p>
 
@@ -110,7 +110,7 @@ The scene should come in completely gray. This is okay and is only because the v
 </p>
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-02.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-02.png"><br>
 <sub><i>Woah!</i></sub>
 </p>
 
@@ -128,7 +128,7 @@ If you are using a standard three-button mouse and are running Windows, the cont
 **Camera zoom**: Scroll wheel up and down.
 **Free look**: Press Shift + ~. You'll enter free look mode. Refer to the below image for navigating in free look mode. Once you are done, Left Click to exit at your current position, or Right Click to exit and revert to your previous position.
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-03.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-03.png"><br>
 </p>
 
 ### Resizing the model if needed
@@ -137,18 +137,18 @@ If the model is really big, it may clip out of Blender's viewport rendering regi
 Click on the **Scale Tool**, and you should now see a draggable circle. Click and hold on the white circle, and drag it inwards whilst holding **CTRL**. Holding down CTRL will make the model's scale snap to tenths. This'll make it easier to re-scale models in the future, if needed. It should now be exactly 1/10th the size it once was. Repeat this process if needed.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-04.gif"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-04.gif"><br>
 </p>
 
 ### Reducing your model's polygon count if needed
 If you haven't already, **ensure the Overlay button is blue (enabled), and navigate to the Viewport Overlay menu. Ensure Statistics is enabled**.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-05.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-05.png"><br>
 </p>
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-06.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-06.png"><br>
 </p>
 
 Some additional information about your model should appear at the upper-left corner of your viewport. **Pay attention to your *Triangles* count.** In the model I just imported, it's over 440,000 triangles, which probably won't run on original hardware very well. This is where reducing the polygon count comes into play.
@@ -158,7 +158,7 @@ Since the custom enviornment will only be a certain portion of the track, everyt
 Next, if the polygon count is still too high, then each model will have to be **cleaned up**. Cleaning up models is not something the guide will cover, and it requires a lot of time and paitence to do just right. To start off, enter Edit Mode by selecting a model and pressing **TAB** (or click on the mode selection dropdown in the upper-left corner of the viewport). Select what you want to clean up, and navigate to the following menu:
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-07.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-07.png"><br>
 </p>
 
 There will be several options for cleaning up the model and reducing its polygon count. Explore each option and find the one that suits your need the best.
@@ -166,7 +166,7 @@ There will be several options for cleaning up the model and reducing its polygon
 Additionally, if the vertex count is too high, using **Merge by Distance** at a very low merge distance can merge two vertices at the same position, greatly reduing the vertex count.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-08.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-08.png"><br>
 <sub><i>The cleaned-up result!</i></sub>
 </p>
 
@@ -174,13 +174,13 @@ Additionally, if the vertex count is too high, using **Merge by Distance** at a 
 From here, we're ready to save and export. Save the .blend file somewhere you will know where to find it by using **File \> Save**. Then go to **File \> Export \> FBX (.fbx)**. On this screen, change the Path Mode to **Copy**. Next, **deselect all Object Types** except **Mesh**, then under **Armature**, **uncheck Add Leaf Bones**. Name the file and save it somewhere you will be able to find it.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-12.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-12.png"><br>
 <sub><i>Do all these things before you export!</i></sub>
 </p>
 
 In the directory in which you saved your *.fbx* file, there should be a folder with all the textures. If the textures are not already in the same directory as your *.fbx* file, move the contents of the folder into the same directory as the *.fbx*, then delete the emptied folder.
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-13a.png"><img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-13b.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-13a.png"><img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-13b.png"><br>
 <sub><i>Ensure the images are placed in the same directory as the .fbx.</i></sub>
 </p>
 
@@ -189,7 +189,7 @@ In the directory in which you saved your *.fbx* file, there should be a folder w
 Open RiiStudio.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-10.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-10.png"><br>
 </p>
 
 The starting window should be pretty blank. To open your *.fbx* file, either **Navigate to File > Open**, and select your *.fbx* from the file selection dialogue, or simply drag your .fbx file to the RiiStudio window to import it.
@@ -199,7 +199,7 @@ If the program asks you which file format to create, choose the **BRRES Model** 
 In the following menu, configure the options so your window apperas as below.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-11.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-11.png"><br>
 </p>
 
 > [!NOTE]
@@ -211,7 +211,7 @@ In the following menu, configure the options so your window apperas as below.
 **Click Next to proceed**.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-14.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-14.png"><br>
 </p>
 
 If nothing went wrong with the conversion, your model should be successfully imported! Navigation around the 3D space is pretty similar to Blender's Free Look mode.
@@ -220,7 +220,7 @@ If nothing went wrong with the conversion, your model should be successfully imp
 As for transparent textures, if they are not automatically configured, they can be configured pretty easily by clicking on each material (multi-selection via holding down *CTRL* is supported), and setting their transparency option to **Stencil Alpha** or **Translucent**, depending on if the transparent texture has translucent pixels or not.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-15.gif"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-15.gif"><br>
 </p>
 
 The model should then be ready to export as a *.brres*! Go to **File > Save As**, and **save the *.brres***.
@@ -230,10 +230,10 @@ The model should then be ready to export as a *.brres*! Go to **File > Save As**
 In BrawlCrate, **open the BRRES file** by choosing **File > Open...**. Select the *.brres* you just saved, and **click *Open***.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-15.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-15.png"><br>
 </p>
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-16.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-16.png"><br>
 </p>
 
 Upon clicking on the *.mdl0* in the *3DModels(NW4R)* folder, you should see your 3D model!
@@ -242,7 +242,7 @@ Upon clicking on the *.mdl0* in the *3DModels(NW4R)* folder, you should see your
 Check the file size of the *.brres* you just opened. If it's very large (over ~3 MB), you may want to reduce the filesize by **reducing the size of textures**. This can be done easily by going into the *Textures(NW4R)* folder, right-clicking on a *.TEX0* image that is large in size (256x256 or over is considered large), and clicking on **Re-Encode**.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-17.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-17.png"><br>
 </p>
 
 In the following window that opens, you can reduce the image size by changing the values in **Dimensions** to something lower. **Ensure both image dimensions are a power of 2 (2,4,8,16,32,64,128,256...)**. Click Okay when finished.
@@ -253,10 +253,10 @@ Once you are satisfied with what you have, save the *.brres* file by navigating 
 Then, right-click on the red *.brres* file in BrawlCrate, and select **Export All**. Create a new folder where everything will be exported, and then proceed. If BrawlCrate asks for an output format for TEX0Node, select **NW4R Texture (\*.tex0)** from the drop-down menu. Select OK.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-18.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-18.png"><br>
 </p>
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-19.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-19.png"><br>
 <sub><i>The folder in which you exported the .brres assets to should appear something like this.</i></sub>
 </p>
 
@@ -269,13 +269,13 @@ Once opened, right click on the red *.cmpres* file and navigate to **Import > Mo
 > You can import all the textures at once by multiselection through the File Explorer window by pressing **CTRL + A**.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-20.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-20.png"><br>
 </p>
 
 At this point, you may also want to consider renaming the 'course' *.mdl0*. This is the default name for every model exported by RiiStudio. **Especially do this if your board is going to be made up of multiple models**. You can rename a file in the *.brres* in BrawlCrate simply by right-clicking the grey *.mdl0* file and navigating to **Rename**, or pressing **CTRL + N**.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-21.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-21.png"><br>
 </p>
 
 That should be it! **Remember to save the *.cmpres* in BrawlCrate by pressing CTRL + S.**
@@ -289,7 +289,7 @@ Start by opening a text editor of your choice. I *highly* recommend **Visual Stu
 >Before editing your *.scene*, it is best you understand what is going on in it, first.
 >
 ><p align="center">
-><img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-22.png"><br>
+><img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-22.png"><br>
 ></p>
 >
 >Everything is laid out in a hierarchical manner. There is **one** root, and **one** *TLItemRoot*. This *TLItemRoot* contains every *item* that is shown in the background at all times. Anything not in *TLItemRoot* but inside other roots such as *V_MOVE1* or *V_MOVE2* are shown under certain circumstances. Generally, you wont be needing to use those, unless your board has multiple switch states, in which case using those *V_MOVE* roots becomes necessary. **Otherwise, just leave those alone for the time being. These will be explained in a separate tutorial**.
@@ -305,7 +305,7 @@ For each model in your enviornment, there should be a *.rmdl* item for each one.
 Replace the word *model* in your *.rmdl* entry (for both the entry's name and the **Filename** parameter) to whatever your *.mdl0* is named in your *.cmpres*.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-23.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-23.png"><br>
 </p>
 
 **Save the *.scene* file!**
@@ -321,13 +321,13 @@ Here is an **easy way** to start testing your board quickly between edits! Dolph
 If you haven't already, dump a **clean** copy of your Fortune Street game. You can do this by adding your *.iso/.wbfs/etc.* to a path set up in Dolphin, and then proceeding by right-clicking your game on the list, and opening the **Properties** menu.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-24.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-24.png"><br>
 </p>
 
 Inside the properties window that appears, chose the **Filesystem** tab from the top selector (you may have to press a button to scroll for it).
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-25.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-25.png"><br>
 </p>
 
 Upon entering the **Filesystem** menu, you should come across something like this. Right-click on **Disk**, and select **Extract Entire Disc...**. Extract it somewhere.
@@ -337,7 +337,7 @@ Upon entering the **Filesystem** menu, you should come across something like thi
 Navigate to the directory in which you extracted your game. Inside the extracted filesystem, navigate to **\\DATA\\files\\bg\\langXX\\**. (**XX** is the language of your game. Select the language you use for the game. If using an American copy of the game, use langEN, not langUK).
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-26.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-26.png"><br>
 </p>
 
 The boards here are refered to by their internal IDs. Boards prefixed with *bg0XX* are **Super Mario** series boards. Boards prefixed with *bg1XX* are **Dragon Quest** series boards. **bg901** is the tutorial background. **bg103** and **bg103_e** are the exact same, however **bg103** is only used in Standard mode, while **bg103_e** is used in Easy mode.
@@ -374,14 +374,14 @@ Next, go back until you reach the **\\files\\** directory. Navigate to the **sce
 You can test your edited filesystem of Fortune Street now by opening the **main.dol** file located in **DATA\\sys\\** of your extracted game in Dolphin. I recommend setting a path in Dolphin to there, so you can easily test subsequently.
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-27.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-27.png"><br>
 </p>
 
 Now load into your board and see if everything works!
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-28.png"><br>
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-29.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-28.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-29.png"><br>
 <sub><i>It's in! ...kind of?</i></sub>
 </p>
 
@@ -396,8 +396,8 @@ What happens next will be a bit of trial and error. Adjust the parameters of the
 Remember to save the *.scene* file, and replace the *.scene* in the filesystem if you're not editing directly from it!
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-30.png"><br>
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-31.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-30.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-31.png"><br>
 <sub><i>Bazinga!</i></sub>
 </p>
 
@@ -405,7 +405,7 @@ Remember to save the *.scene* file, and replace the *.scene* in the filesystem i
 This concludes the basic walkthrough of taking a 3D model and importing it as an enviornment in Fortune Street. However, this is only scratching the surface of the possibilities of custom backgrounds! While the background may not be very pretty-looking right now, in the future parts of this mega-tutorial, we will be covering adding effects such as bloom, lighting, and shading to make your boards **really** pop and shine!
 
 <p align="center">
-<img src="/wiki/FortuneStreetModding/fortunestreetmodding.github.io/assets/background_tutorial/bgtuto-32.png"><br>
+<img src="/FortuneStreetModding/fortunestreetmodding.github.io/wiki/assets/background_tutorial/bgtuto-32.png"><br>
 <sub><i>Runs just fine on 2006 hardware too!</i></sub>
 </p>
 
