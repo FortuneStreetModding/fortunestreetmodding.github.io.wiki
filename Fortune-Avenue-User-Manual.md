@@ -292,7 +292,7 @@ To set waypoints on a tile manually, first select the tile you want to path. The
 
 The `Waypoint # Start` section references the ID number of the tile which players **come from** to reach the selected tile. 255 represents `null`, so a waypoint with a Start of 255 doesn’t exist. This is used if there are fewer than 4 tiles that players can come from.
 
-The `Waypoint # Destination` section determines the ID number of the tile which the players **go to** after landing on the selected tile. 255 represents `null`, so a waypoint with a Destination of 255 lacks that destination. This is used if there are fewer than 3 tiles that players can go to from this tile.
+The `Waypoint # Destination` section determines the ID number of the tile which the players **go to** after passing the selected tile. 255 represents `null`, so a waypoint with a Destination of 255 lacks that destination. This is used if there are fewer than 3 tiles that players can go to from this tile.
 
 Each numbered waypoint is for a different path the player can take to and from the selected tile.
 
