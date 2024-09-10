@@ -1,3 +1,3 @@
 * Getting Started
 * Fortune Avenue
-* CSMM (Custom Street Map Manager)
+* [CSMM User Manual](CSMM-User-Manual)
