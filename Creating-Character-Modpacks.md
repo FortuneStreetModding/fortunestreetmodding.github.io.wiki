@@ -25,7 +25,7 @@ This guide covers the process of taking a Fortune Street-compatible custom chara
 The first step is to grab the [character modpack template](./assets/character_modpack_template.zip). There are a number of edits that must be made in order to create a usable character modpack, which are as follows:
 
 1) Rename the `character_<character_name>.py` and `character_<character_name>.json` files with the human-readable name of the character you are importing. (e.g. `character_rosalina.py` and `character_rosalina.json`)
-2) Copy your character's `.brres` model to the chara subdirectory, changing its name to `ch_<nt or dq>_<character_code>.brres`. (e.g `ch_dq_snd.brres`)
+2) Copy your character's `.brres` model to the `chara` subdirectory, changing its name to `ch_<nt or dq>_<character_code>.brres`. (e.g `ch_dq_snd.brres`)
 3) Copy your character's icon, in .png format, to the `game/mg_darts.brres` subdirectory, and change its name to `dart01_<character_code>1.png`. (e.g. `dart01_snd1.png`)
 4) Copy your character's icon, in .png format, to the `game/ui_game_f_<character_code>.arc` subdirectory, and change its name to `facewdw_<character_code>1.png`. Be sure to also change the name of the subdirectory to include the same character code, as well. (e.g. `facewdw_snd1.png` and `ui_game_f_snd.arc`)
 5) Open `manifest.json` and update all the instances of `<character_name>` and `<character_code>` as described previously. Update the `last_updated` key to today's date in YYYY/MM/DD format, as well. Also, replace `<character to replace>` with the human-readable name of the character this mod should replace. (e.g. `Stella`)
