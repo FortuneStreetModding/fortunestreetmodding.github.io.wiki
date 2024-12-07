@@ -63,7 +63,9 @@ The first step is to grab the [character modpack template](./assets/character_mo
 * Modify the remaining `<character_code>` and `<character_name>` instances, being sure to change anything with a `# MODIFY THIS` comment near it. You can remove the comments once done.
 
 ### Troubleshooting
-* **MAKE ABSOLUTELY CERTAIN** that you are using the latest version of CSMM. Character modpacks are **NOT COMPATIBLE** with CSMM versions below 7.1.0.
+> [!Caution]
+> * **MAKE ABSOLUTELY CERTAIN** that you are using the latest version of CSMM. Character modpacks are **NOT COMPATIBLE** with program versions below 7.1.0 and will cause CSMM to crash.
+
 * Be sure the entry in `modlist.txt` matches "+" followed by the name of the `.json` and `.py` files, minus the file extensions. (e.g. `+character_rosalina`)
 * Make sure that if you remove one of `UI_MSGS` or `UI_MSGS_ALL`, that you leave braces behind. Otherwise CSMM will likely crash, as leaving the equals sign hanging is invalid in the Python language. (e.g. `UI_MSGS = {}` )
 * Be sure absolutely everything that has a `# MODIFY THIS` comment near it in `character_<character_name>.py` gets modified. If you don't, the mod won't work, or worse...CSMM may crash.
