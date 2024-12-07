@@ -14,8 +14,12 @@ This guide covers the process of taking a Fortune Street-compatible custom chara
 * [Summary](#summary)
 * [Steps](#steps)
   * [Items to modify in the `character_<character_name>.py` file](#items-to-modify-in-the-character_character_namepy-file)
-* [Common Troubleshooting Steps](#common-troubleshooting-steps)
+* [Troubleshooting](#troubleshooting)
 * [Conclusion](#conclusion)
+
+### Commonly-used Terms
+`<character_code>` = three-letter code of the character who's slot you are replacing. (e.g. snd = Stella)
+`<character_name>` = the human-readable name of the character you are importing. (e.g. Rosalina)
 
 ### Steps
 The first step is to grab the [character modpack template](./assets/character_modpack_template.zip). There are a number of edits that must be made in order to create a usable character modpack, which are as follows:
@@ -36,7 +40,7 @@ The first step is to grab the [character modpack template](./assets/character_mo
 * When updating the write value, be sure to change any spaces to `\x`. Place `\x` between each byte, following the format the template uses. (e.g. `\x00\x01\x02\x03`)
 * Modify the remaining `<character_code>` and `<character_name>` instances, being sure to change anything with a `# MODIFY THIS` comment near it. You can remove the comments once done.
 
-### Common Troubleshooting Steps
+### Troubleshooting
 * **MAKE ABSOLUTELY CERTAIN** that you are using the latest version of CSMM. Character modpacks are **NOT COMPATIBLE** with CSMM versions below 7.1.0.
 * Be sure the entry in `modlist.txt` matches "+" followed by the name of the `.json` and `.py` files, minus the file extensions. (e.g. `+character_rosalina`)
 * Make sure that if you remove one of `UI_MSGS` or `UI_MSGS_ALL`, that you leave braces behind. Otherwise CSMM will likely crash, as leaving the equals sign hanging is invalid in the Python language. (e.g. `UI_MSGS = {}` )
