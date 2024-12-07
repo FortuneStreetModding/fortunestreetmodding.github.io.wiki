@@ -1,16 +1,6 @@
 ### Written by nikkiwritescode
 
-### Summary
-This guide covers the process of taking a Fortune Street-compatible custom character and making a CSMM-compatible modpack from it. The process is not incredibly complex, but it's also not incredibly intuitive. No tools exist to assist with this, so it is a manual process for now.
-
-> [!NOTE]
-> Please note that this is NOT a guide for creating characters. Several Custom Street members have discussed writing such a guide, so when that happens, this document will be updated to link to it.
-
-> [!WARNING]
-> Character modpacks are **NOT** compatible with versions of CSMM below 7.1.0.
-
 ## Table of Contents
-
 * [Summary](#summary)
 * [Steps](#steps)
   * [Rename files](#rename-files)
@@ -22,6 +12,15 @@ This guide covers the process of taking a Fortune Street-compatible custom chara
   * [Modifying `character_<character_name>.py`](#modifying-character_character_namepy)
 * [Troubleshooting](#troubleshooting)
 * [Conclusion](#conclusion)
+
+### Summary
+This guide covers the process of taking a Fortune Street-compatible custom character and making a CSMM-compatible modpack from it. The process is not incredibly complex, but it's also not incredibly intuitive. No tools exist to assist with this, so it is a manual process for now.
+
+> [!NOTE]
+> Please note that this is NOT a guide for creating characters. Several Custom Street members have discussed writing such a guide, so when that happens, this document will be updated to link to it.
+
+> [!WARNING]
+> Character modpacks are **NOT** compatible with versions of CSMM below 7.1.0.
 
 ### Commonly-Used Terms
 * `<character_code>` = three-letter code of the character whose slot you are replacing. (e.g. snd = Stella)
