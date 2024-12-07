@@ -1,10 +1,13 @@
 ### Written by nikkiwritescode
 
 ### Summary
+This guide covers the process of taking a Fortune Street-compatible custom character and making a CSMM-compatible modpack from it. The process is not incredibly complex, but it's also not incredibly intuitive. No tools exist to assist with this, so it is a manual process for now.
+
 > [!NOTE]
 > Please note that this is NOT a guide for creating characters. Several Custom Street members have discussed writing such a guide, so when that happens, this document will be updated to link to it.
 
-This guide covers the process of taking a Fortune Street-compatible custom character and making a CSMM-compatible modpack from it. The process is not incredibly complex, but it's also not incredibly intuitive. No tools exist to assist with this, so it is a manual process for now.
+> [!WARNING]
+> Character modpacks are **NOT** compatible with versions of CSMM below 7.1.0.
 
 ## Table of Contents
 
@@ -15,7 +18,6 @@ This guide covers the process of taking a Fortune Street-compatible custom chara
 * [Conclusion](#conclusion)
 
 ### Steps
-
 The first step is to grab the [character modpack template](./assets/character_modpack_template.zip). There are a number of edits that must be made in order to create a usable character modpack, which are as follows:
 
 1) Rename the `character_<character_name>.py` and `character_<character_name>.json` files with the human-readable name of the character you are importing. (e.g. `character_rosalina.py` and `character_rosalina.json`)
@@ -28,7 +30,7 @@ The first step is to grab the [character modpack template](./assets/character_mo
 8. Open `character_<character_name>.py`. There will be several items in here that we will need to modify.
 
 #### Items to modify in the `character_<character_name>.py` file
-* UI_MSGS is in the format of `CSV line number: "text of line"`, so make sure to cross-reference with the dialogue `ui_message.<language>.csv` file to ensure you are editing the right lines. At a minimum, you will want to change the character name and description lines. (Each language has the same line numbers, so you only need to reference one of the files.)
+* `UI_MSGS` is in the format of `CSV line number: "text of line"`, so make sure to cross-reference with the dialogue `ui_message.<language>.csv` file to ensure you are editing the right lines. At a minimum, you will want to change the character name and description lines. (Each language has the same line numbers, so you only need to reference one of the files.)
 * When you see a line similar to `mainDol.seek(mapper.boomToFileAddress(0x80000000)`, modify the address (beginning in `0x8000`) and the value on the next line with the character color data in hexadecimal format.
 * The address to use is the Boom Street Virtual Address, prefixed with `0x`. If you have a five-digit file address, use the [Fortune Street Modding Address Calculator](https://fortunestreetmodding.github.io/calculator) to find the correct value.
 * When updating the write value, be sure to change any spaces to `\x`. Place `\x` between each byte, following the format the template uses. (e.g. `\x00\x01\x02\x03`)
