@@ -16,9 +16,9 @@ This guide covers the process of taking a Fortune Street-compatible custom chara
   * [Rename files](#rename-files)
   * [The `chara` subdirectory](#the-chara-subdirectory)
   * [The `game` subdirectory](#the-game-subdirectory)
-  * [Modifying `manifest.json`](#modifying-manifest-json)
-  * [Modifying `modlist.txt`](#modifying-modlist-txt)
-  * [Modifying `character_<character_name>.py` file](#modifying-character-character_name-py)
+  * [Modifying `manifest.json`](#modifying-manifestjson)
+  * [Modifying `modlist.txt`](#modifying-modlisttxt)
+  * [Modifying `character_<character_name>.py` file](#modifying-character-character_namepy)
 * [Troubleshooting](#troubleshooting)
 * [Conclusion](#conclusion)
 
