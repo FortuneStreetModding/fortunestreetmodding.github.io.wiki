@@ -10,6 +10,7 @@ There are currently eleven guides in this wiki:
 * [Creating Custom Music for your Board](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Custom-Music-for-your-Board) (new!)
 * [Publishing Custom Music to Google Drive](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Publishing-Custom-Music-to-Google-Drive) (new!)
 * [Publishing Boards to GitHub](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Publishing-Boards-to-GitHub) (new!)
+* [Creating Character Modpacks](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Creating-Character-Modpacks) (new!)
 * [Assembly Hacking Reference](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Assembly-Hacking-Reference)
 * [Main.dol Editing Guide](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Main.dol-Editing-Guide)
 * [Step by Step guide to playing on Wiimmfi with Dolphin](https://github.com/FortuneStreetModding/fortunestreetmodding.github.io/wiki/Editing-Step-by-Step-guide-to-playing-on-Wiimmfi-with-Dolphin)
