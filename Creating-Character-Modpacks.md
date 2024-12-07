@@ -18,8 +18,8 @@ This guide covers the process of taking a Fortune Street-compatible custom chara
 * [Conclusion](#conclusion)
 
 ### Commonly-used Terms
-`<character_code>` = three-letter code of the character who's slot you are replacing. (e.g. snd = Stella)
-`<character_name>` = the human-readable name of the character you are importing. (e.g. Rosalina)
+* `<character_code>` = three-letter code of the character whose slot you are replacing. (e.g. snd = Stella)
+* `<character_name>` = the human-readable name of the character you are importing. (e.g. Rosalina)
 
 ### Steps
 The first step is to grab the [character modpack template](./assets/character_modpack_template.zip). There are a number of edits that must be made in order to create a usable character modpack, which are as follows:
