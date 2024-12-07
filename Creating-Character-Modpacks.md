@@ -17,7 +17,7 @@ This guide covers the process of taking a Fortune Street-compatible custom chara
 * [Troubleshooting](#troubleshooting)
 * [Conclusion](#conclusion)
 
-### Commonly-used Terms
+### Commonly-Used Terms
 * `<character_code>` = three-letter code of the character whose slot you are replacing. (e.g. snd = Stella)
 * `<character_name>` = the human-readable name of the character you are importing. (e.g. Rosalina)
 
