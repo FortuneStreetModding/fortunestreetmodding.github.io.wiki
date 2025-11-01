@@ -50,6 +50,10 @@ Now that the music files are in Google Drive, you can remove those from the dire
 
 A Pull Request should now be open for your new board!
 
+### Step 5: Respond to the Custom Street Board Submission Form
+Please answer the questions about the board you created in the form at the link below.
+* Custom Street Board Submission Form Link: https://forms.gle/T3qqNMqPAbHut3pk7
+
 ## Conclusion
 Uploading your content is not that difficult, the process just takes some getting used to. If you have trouble, please feel free to reach out on the Custom Street Discord server! We're always happy to help.
 
