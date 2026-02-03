@@ -19,7 +19,16 @@ We hope to automate this process to some degree in the future, but in the meanti
 
 ## Uploading your Music to Google Drive
 * Upload the `.zip` file to Google Drive.
-* In Google Drive, right-click the `.zip` file and click **Get Link**.
+* In Google Drive, right-click the `.zip` file and click **share**.
+
+<img width="2222" height="381" alt="スクリーンショット 2026-02-03 100712" src="https://github.com/user-attachments/assets/7bf5b55e-d67f-4e32-bf73-a6e581ef4667" />
+
+* Click `Limited`, then select `Everyone with the link`.
+<img width="513" height="420" alt="スクリーンショット 2026-02-02 191856" src="https://github.com/user-attachments/assets/253a89f3-ff9d-4ca3-85dd-4e965ecba7f1" />
+
+* Confirm that `Everyone with the link` is displayed, then press `Copy link` to copy the link.
+<img width="511" height="428" alt="スクリーンショット 2026-02-03 102658" src="https://github.com/user-attachments/assets/984ba0a5-30c3-43dd-a83b-2d256598fa80" />
+
 * Go to https://sites.google.com/site/gdocs2direct/ and paste your link in. 
 * Copy the resulting output link. 
 * Inspect this link. If it does not contain the string `&confirm=1`, add it to the end of the link, and copy it again. It is now in the format we are looking for.
